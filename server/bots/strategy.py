@@ -842,7 +842,10 @@ def _follow(view: SeatView) -> Decision:
 
     candidates = list(legal)
     # Keep the XXI back when an opponent could still catch it with the skíz.
-    if at_risk and foe_after:
+    # Played on 2026-11-26: an opponent's skíz already lies in this trick, so the XXI would be
+    # caught right now. Any other card goes first, even the pagát.
+    skiz_on_table = any(_is(card, SKIZ) and not view.is_teammate(seat) for seat, card in trick)
+    if (at_risk and foe_after) or skiz_on_table:
         safer = [c for c in candidates if not _is(c, XXI)]
         candidates = safer or candidates
     # An announced pagát ulti needs the pagát at the very end

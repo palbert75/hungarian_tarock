@@ -1195,3 +1195,18 @@ def test_ulti_cover_wins_the_teammates_tarokk_lead_with_a_sure_tarokk():
                       history=history)
     plain.called_rank = "XX"
     assert decide_card(plain).reason_key == "hint.follow.teammate_wins_low"
+
+
+def test_xxi_is_not_thrown_under_an_opponents_skiz_to_save_the_pagat():
+    # Played on 2026-11-26: an opponent leads the skíz, the bot holds the XXI and the pagát
+    # and gave the XXI away. The skíz lies on the table, so the pagát goes, not the XXI.
+    view = play_view("XXI I hK dQ", trick=[(1, "skiz")], position=0, declarer=1, partner=2)
+    assert played(decide_card(view), view) == "I"
+    # The same when the skíz comes later in the trick, and with trull on the other side
+    trull = Announcement(player_position=1, announcement_type=AnnouncementType.TRULL)
+    view = play_view("XXI I hK dQ", trick=[(3, "X"), (2, "skiz")], position=0, declarer=1, partner=2,
+                     announcements=[trull])
+    assert played(decide_card(view), view) == "I"
+    # With a third tarokk the pagát stays too
+    view = play_view("XXI VII I hK", trick=[(1, "skiz")], position=0, declarer=1, partner=2)
+    assert played(decide_card(view), view) == "VII"
