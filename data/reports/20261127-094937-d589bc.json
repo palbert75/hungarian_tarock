@@ -1,0 +1,4268 @@
+{
+ "id": "20261127-094937-d589bc",
+ "created_at": "2026-11-27T09:49:37.074959+00:00",
+ "room_id": "f37c0845-37fc-42fa-add9-ba900afe5ceb",
+ "reporter": {
+  "position": 0,
+  "name": "Gellért 🤑"
+ },
+ "text": "2. Vagy 4. Körben miért nem üti a nagy lapokkal a bot ? Végig hívná a tarokkokat és az ulti meglenne",
+ "seats": [
+  {
+   "position": 0,
+   "name": "Gellért 🤑",
+   "bot": false,
+   "vacant": false
+  },
+  {
+   "position": 1,
+   "name": "Bot Jani",
+   "bot": true,
+   "vacant": false
+  },
+  {
+   "position": 2,
+   "name": "Bot Kati",
+   "bot": true,
+   "vacant": false
+  },
+  {
+   "position": 3,
+   "name": "Bot Pista",
+   "bot": true,
+   "vacant": false
+  }
+ ],
+ "game": {
+  "game_id": "2cd3fb23-e0b1-4ed3-ad43-4ac7ee6054aa",
+  "phase": "game_end",
+  "players": [
+   {
+    "id": "b18fad5f-3c23-441b-bc05-2479ea7da3f0",
+    "name": "Gellért 🤑",
+    "position": 0,
+    "hand_size": 0,
+    "is_connected": true,
+    "is_ready": true,
+    "is_declarer": true,
+    "total_points": 27,
+    "tricks_won_count": 2,
+    "is_bot": false,
+    "bot_controlled": false,
+    "vacant": false,
+    "total_score": 27,
+    "polgarmester": false,
+    "ready_next": false,
+    "tarokks_discarded": 1,
+    "hand": [],
+    "tricks_won": [
+     {
+      "id": "cda18191-1bb3-4393-aef4-d666c18dcfa3",
+      "suit": "tarokk",
+      "rank": "VI",
+      "points": 1,
+      "card_type": "tarokk"
+     },
+     {
+      "id": "fb8ac258-13e0-48de-bee9-a7f6a94c8983",
+      "suit": "tarokk",
+      "rank": "skiz",
+      "points": 5,
+      "card_type": "honour"
+     },
+     {
+      "id": "b0f7c842-50d6-4a20-9080-11f6f33fae7a",
+      "suit": "tarokk",
+      "rank": "VII",
+      "points": 1,
+      "card_type": "tarokk"
+     },
+     {
+      "id": "cf5679a2-9cfd-4c22-90b9-cea1605a6947",
+      "suit": "tarokk",
+      "rank": "II",
+      "points": 1,
+      "card_type": "tarokk"
+     },
+     {
+      "id": "c57fe5be-6fb8-4263-8809-57a920393802",
+      "suit": "diamonds",
+      "rank": "10",
+      "points": 1,
+      "card_type": "suit"
+     },
+     {
+      "id": "53c44c65-382b-4a62-8aa8-baec45b855d5",
+      "suit": "diamonds",
+      "rank": "J",
+      "points": 2,
+      "card_type": "suit"
+     },
+     {
+      "id": "4c8d4253-3a5f-4f82-b21b-4e8b44f5649b",
+      "suit": "diamonds",
+      "rank": "K",
+      "points": 5,
+      "card_type": "king"
+     },
+     {
+      "id": "5e4b9410-0fb4-4089-85a9-7f09e1c5c19a",
+      "suit": "diamonds",
+      "rank": "Q",
+      "points": 4,
+      "card_type": "suit"
+     }
+    ],
+    "discard_pile": [
+     {
+      "id": "0893aa2b-e2eb-413b-99f5-31a58d1640e7",
+      "suit": "tarokk",
+      "rank": "IV",
+      "points": 1,
+      "card_type": "tarokk"
+     },
+     {
+      "id": "cd2e8096-c53e-47f1-b0fc-72c73ea68ff0",
+      "suit": "diamonds",
+      "rank": "C",
+      "points": 3,
+      "card_type": "suit"
+     },
+     {
+      "id": "64433fa2-48f3-41cc-9642-f2dcb368a4eb",
+      "suit": "clubs",
+      "rank": "C",
+      "points": 3,
+      "card_type": "suit"
+     }
+    ],
+    "partner_revealed": false,
+    "talon_card_ids": [
+     "fb8ac258-13e0-48de-bee9-a7f6a94c8983",
+     "ee783540-29cc-4960-977d-47a99ebdcfa0",
+     "64433fa2-48f3-41cc-9642-f2dcb368a4eb"
+    ]
+   },
+   {
+    "id": "ad4e9351-e447-4ecf-950b-94cf9e4f29de",
+    "name": "Bot Jani",
+    "position": 1,
+    "hand_size": 0,
+    "is_connected": true,
+    "is_ready": true,
+    "is_declarer": false,
+    "total_points": 56,
+    "tricks_won_count": 5,
+    "is_bot": true,
+    "bot_controlled": true,
+    "vacant": false,
+    "total_score": 9,
+    "polgarmester": false,
+    "ready_next": false,
+    "tarokks_discarded": 0,
+    "is_partner": true,
+    "hand": [],
+    "tricks_won": [
+     {
+      "id": "72b4b699-c68a-430d-81c4-ae25f37e1c6f",
+      "suit": "hearts",
+      "rank": "10",
+      "points": 1,
+      "card_type": "suit"
+     },
+     {
+      "id": "1eee4d09-0da0-4c84-b68f-55921fcc3a93",
+      "suit": "tarokk",
+      "rank": "XIV",
+      "points": 1,
+      "card_type": "tarokk"
+     },
+     {
+      "id": "5e1e90b2-1003-43fa-8420-dc30c275ecdc",
+      "suit": "tarokk",
+      "rank": "XIX",
+      "points": 1,
+      "card_type": "tarokk"
+     },
+     {
+      "id": "d856a533-b144-42e2-848a-b91209e6584d",
+      "suit": "hearts",
+      "rank": "Q",
+      "points": 4,
+      "card_type": "suit"
+     },
+     {
+      "id": "6db06cd5-9d72-4251-86cb-c6f485c55c91",
+      "suit": "tarokk",
+      "rank": "XXI",
+      "points": 5,
+      "card_type": "honour"
+     },
+     {
+      "id": "13ed00d0-f418-421f-bf1e-5fd929fcf287",
+      "suit": "spades",
+      "rank": "10",
+      "points": 1,
+      "card_type": "suit"
+     },
+     {
+      "id": "668fcfbc-660c-4425-8508-4a272eaec322",
+      "suit": "tarokk",
+      "rank": "XIII",
+      "points": 1,
+      "card_type": "tarokk"
+     },
+     {
+      "id": "5f0446ed-6865-42e0-af56-bc64eff46b5b",
+      "suit": "tarokk",
+      "rank": "XI",
+      "points": 1,
+      "card_type": "tarokk"
+     },
+     {
+      "id": "330f6747-958c-4939-80fd-18fe268cb998",
+      "suit": "tarokk",
+      "rank": "XX",
+      "points": 1,
+      "card_type": "tarokk"
+     },
+     {
+      "id": "7f6a1bf8-b8c3-441c-821e-d2eff78f5303",
+      "suit": "spades",
+      "rank": "C",
+      "points": 3,
+      "card_type": "suit"
+     },
+     {
+      "id": "35f96dc3-f6bc-4769-8120-1a7b85e67b2e",
+      "suit": "spades",
+      "rank": "J",
+      "points": 2,
+      "card_type": "suit"
+     },
+     {
+      "id": "ee783540-29cc-4960-977d-47a99ebdcfa0",
+      "suit": "tarokk",
+      "rank": "XVI",
+      "points": 1,
+      "card_type": "tarokk"
+     },
+     {
+      "id": "67feea22-44a5-4e0a-bd74-e1dfba0f4d79",
+      "suit": "tarokk",
+      "rank": "V",
+      "points": 1,
+      "card_type": "tarokk"
+     },
+     {
+      "id": "dc18b47e-0dd1-46bc-88b3-01322dcd4234",
+      "suit": "spades",
+      "rank": "K",
+      "points": 5,
+      "card_type": "king"
+     },
+     {
+      "id": "9e917493-c73b-41f2-a13d-0b406c3903d8",
+      "suit": "hearts",
+      "rank": "J",
+      "points": 2,
+      "card_type": "suit"
+     },
+     {
+      "id": "6f350cfa-5dc7-49fb-857d-5a8f4c88785d",
+      "suit": "tarokk",
+      "rank": "I",
+      "points": 5,
+      "card_type": "honour"
+     },
+     {
+      "id": "e3944c44-f54f-4253-92a3-339d5561ecbe",
+      "suit": "spades",
+      "rank": "Q",
+      "points": 4,
+      "card_type": "suit"
+     },
+     {
+      "id": "2e8803f7-c8d5-4e52-a319-0f62bddad084",
+      "suit": "hearts",
+      "rank": "K",
+      "points": 5,
+      "card_type": "king"
+     },
+     {
+      "id": "5fea2794-069d-4704-b06a-c20c9f563eac",
+      "suit": "hearts",
+      "rank": "C",
+      "points": 3,
+      "card_type": "suit"
+     },
+     {
+      "id": "2f796bf5-ce2c-494e-b6f9-f7115718e4bf",
+      "suit": "clubs",
+      "rank": "K",
+      "points": 5,
+      "card_type": "king"
+     }
+    ],
+    "discard_pile": [
+     {
+      "id": "ee012c68-b593-47d2-a724-b7f131fffb00",
+      "suit": "clubs",
+      "rank": "Q",
+      "points": 4,
+      "card_type": "suit"
+     }
+    ],
+    "partner_revealed": true,
+    "talon_card_ids": [
+     "6db06cd5-9d72-4251-86cb-c6f485c55c91"
+    ]
+   },
+   {
+    "id": "bbcac827-e96c-413d-828d-4ad6c57fd0d3",
+    "name": "Bot Kati",
+    "position": 2,
+    "hand_size": 0,
+    "is_connected": true,
+    "is_ready": true,
+    "is_declarer": false,
+    "total_points": 5,
+    "tricks_won_count": 1,
+    "is_bot": true,
+    "bot_controlled": true,
+    "vacant": false,
+    "total_score": -43,
+    "polgarmester": false,
+    "ready_next": false,
+    "tarokks_discarded": 0,
+    "hand": [],
+    "tricks_won": [
+     {
+      "id": "84703084-a36a-489b-b346-ded3a9bf3f41",
+      "suit": "tarokk",
+      "rank": "X",
+      "points": 1,
+      "card_type": "tarokk"
+     },
+     {
+      "id": "26828aae-bd23-453c-9607-5d7af3035ca2",
+      "suit": "tarokk",
+      "rank": "IX",
+      "points": 1,
+      "card_type": "tarokk"
+     },
+     {
+      "id": "6a90fdc6-88d6-484b-bb28-19f10509821e",
+      "suit": "tarokk",
+      "rank": "XVII",
+      "points": 1,
+      "card_type": "tarokk"
+     },
+     {
+      "id": "dfb777b5-b6f5-4cb1-88c6-50a1bbf76474",
+      "suit": "tarokk",
+      "rank": "VIII",
+      "points": 1,
+      "card_type": "tarokk"
+     }
+    ],
+    "discard_pile": [
+     {
+      "id": "2bcccefe-57d1-4eaf-9c40-02e634188e73",
+      "suit": "clubs",
+      "rank": "10",
+      "points": 1,
+      "card_type": "suit"
+     }
+    ],
+    "partner_revealed": false,
+    "talon_card_ids": [
+     "2e8803f7-c8d5-4e52-a319-0f62bddad084"
+    ]
+   },
+   {
+    "id": "167b028b-78a5-41ad-b85c-3e7b38a81390",
+    "name": "Bot Pista",
+    "position": 3,
+    "hand_size": 0,
+    "is_connected": true,
+    "is_ready": true,
+    "is_declarer": false,
+    "total_points": 6,
+    "tricks_won_count": 1,
+    "is_bot": true,
+    "bot_controlled": true,
+    "vacant": false,
+    "total_score": 7,
+    "polgarmester": false,
+    "ready_next": false,
+    "tarokks_discarded": 0,
+    "hand": [],
+    "tricks_won": [
+     {
+      "id": "13fb54f2-492e-4ef9-8989-54bb40b98083",
+      "suit": "tarokk",
+      "rank": "XV",
+      "points": 1,
+      "card_type": "tarokk"
+     },
+     {
+      "id": "28e6a5ed-c466-47b7-9392-6608b204ba32",
+      "suit": "tarokk",
+      "rank": "XII",
+      "points": 1,
+      "card_type": "tarokk"
+     },
+     {
+      "id": "e96e9e5c-56b9-4fbf-807e-ba69f35340af",
+      "suit": "tarokk",
+      "rank": "III",
+      "points": 1,
+      "card_type": "tarokk"
+     },
+     {
+      "id": "e79db764-f524-4c6f-85f6-0d0d0d55bfcd",
+      "suit": "tarokk",
+      "rank": "XVIII",
+      "points": 1,
+      "card_type": "tarokk"
+     }
+    ],
+    "discard_pile": [
+     {
+      "id": "cc3ff730-b588-4809-a5d2-10ef03313c72",
+      "suit": "clubs",
+      "rank": "J",
+      "points": 2,
+      "card_type": "suit"
+     }
+    ],
+    "partner_revealed": false,
+    "talon_card_ids": [
+     "dfb777b5-b6f5-4cb1-88c6-50a1bbf76474"
+    ]
+   }
+  ],
+  "dealer_position": 2,
+  "current_turn": 0,
+  "bid_history": [
+   {
+    "player_position": 3,
+    "bid_type": "pass",
+    "game_value": 0,
+    "talon_cards": 0
+   },
+   {
+    "player_position": 0,
+    "bid_type": "three",
+    "game_value": 1,
+    "talon_cards": 3
+   },
+   {
+    "player_position": 1,
+    "bid_type": "pass",
+    "game_value": 0,
+    "talon_cards": 0
+   },
+   {
+    "player_position": 2,
+    "bid_type": "pass",
+    "game_value": 0,
+    "talon_cards": 0
+   }
+  ],
+  "declarer_position": 0,
+  "partner_position": 1,
+  "partner_revealed": true,
+  "called_card_rank": "XX",
+  "trick_number": 10,
+  "trick_leader": 1,
+  "previous_trick_winner": 1,
+  "current_trick": [],
+  "talon": [],
+  "announcements": [
+   {
+    "player_position": 0,
+    "announcement_type": "pagat_ultimo",
+    "announced": true,
+    "contra": false,
+    "recontra": false,
+    "contra_by": null,
+    "recontra_by": null,
+    "points": 10,
+    "multiplier": 1
+   },
+   {
+    "player_position": 1,
+    "announcement_type": "four_kings",
+    "announced": true,
+    "contra": false,
+    "recontra": false,
+    "contra_by": null,
+    "recontra_by": null,
+    "points": 2,
+    "multiplier": 1
+   }
+  ],
+  "tarokk_declarations": {},
+  "trick_history": [
+   {
+    "trick_number": 2,
+    "cards": [
+     {
+      "player_position": 3,
+      "card": {
+       "id": "cda18191-1bb3-4393-aef4-d666c18dcfa3",
+       "suit": "tarokk",
+       "rank": "VI",
+       "points": 1,
+       "card_type": "tarokk"
+      }
+     },
+     {
+      "player_position": 0,
+      "card": {
+       "id": "fb8ac258-13e0-48de-bee9-a7f6a94c8983",
+       "suit": "tarokk",
+       "rank": "skiz",
+       "points": 5,
+       "card_type": "honour"
+      }
+     },
+     {
+      "player_position": 1,
+      "card": {
+       "id": "b0f7c842-50d6-4a20-9080-11f6f33fae7a",
+       "suit": "tarokk",
+       "rank": "VII",
+       "points": 1,
+       "card_type": "tarokk"
+      }
+     },
+     {
+      "player_position": 2,
+      "card": {
+       "id": "cf5679a2-9cfd-4c22-90b9-cea1605a6947",
+       "suit": "tarokk",
+       "rank": "II",
+       "points": 1,
+       "card_type": "tarokk"
+      }
+     }
+    ],
+    "winner": 0,
+    "winner_name": "Gellért 🤑",
+    "lead_suit": "tarokk"
+   },
+   {
+    "trick_number": 3,
+    "cards": [
+     {
+      "player_position": 0,
+      "card": {
+       "id": "84703084-a36a-489b-b346-ded3a9bf3f41",
+       "suit": "tarokk",
+       "rank": "X",
+       "points": 1,
+       "card_type": "tarokk"
+      }
+     },
+     {
+      "player_position": 1,
+      "card": {
+       "id": "26828aae-bd23-453c-9607-5d7af3035ca2",
+       "suit": "tarokk",
+       "rank": "IX",
+       "points": 1,
+       "card_type": "tarokk"
+      }
+     },
+     {
+      "player_position": 2,
+      "card": {
+       "id": "6a90fdc6-88d6-484b-bb28-19f10509821e",
+       "suit": "tarokk",
+       "rank": "XVII",
+       "points": 1,
+       "card_type": "tarokk"
+      }
+     },
+     {
+      "player_position": 3,
+      "card": {
+       "id": "dfb777b5-b6f5-4cb1-88c6-50a1bbf76474",
+       "suit": "tarokk",
+       "rank": "VIII",
+       "points": 1,
+       "card_type": "tarokk"
+      }
+     }
+    ],
+    "winner": 2,
+    "winner_name": "Bot Kati",
+    "lead_suit": "tarokk"
+   },
+   {
+    "trick_number": 4,
+    "cards": [
+     {
+      "player_position": 2,
+      "card": {
+       "id": "c57fe5be-6fb8-4263-8809-57a920393802",
+       "suit": "diamonds",
+       "rank": "10",
+       "points": 1,
+       "card_type": "suit"
+      }
+     },
+     {
+      "player_position": 3,
+      "card": {
+       "id": "53c44c65-382b-4a62-8aa8-baec45b855d5",
+       "suit": "diamonds",
+       "rank": "J",
+       "points": 2,
+       "card_type": "suit"
+      }
+     },
+     {
+      "player_position": 0,
+      "card": {
+       "id": "4c8d4253-3a5f-4f82-b21b-4e8b44f5649b",
+       "suit": "diamonds",
+       "rank": "K",
+       "points": 5,
+       "card_type": "king"
+      }
+     },
+     {
+      "player_position": 1,
+      "card": {
+       "id": "5e4b9410-0fb4-4089-85a9-7f09e1c5c19a",
+       "suit": "diamonds",
+       "rank": "Q",
+       "points": 4,
+       "card_type": "suit"
+      }
+     }
+    ],
+    "winner": 0,
+    "winner_name": "Gellért 🤑",
+    "lead_suit": "diamonds"
+   },
+   {
+    "trick_number": 5,
+    "cards": [
+     {
+      "player_position": 0,
+      "card": {
+       "id": "13fb54f2-492e-4ef9-8989-54bb40b98083",
+       "suit": "tarokk",
+       "rank": "XV",
+       "points": 1,
+       "card_type": "tarokk"
+      }
+     },
+     {
+      "player_position": 1,
+      "card": {
+       "id": "28e6a5ed-c466-47b7-9392-6608b204ba32",
+       "suit": "tarokk",
+       "rank": "XII",
+       "points": 1,
+       "card_type": "tarokk"
+      }
+     },
+     {
+      "player_position": 2,
+      "card": {
+       "id": "e96e9e5c-56b9-4fbf-807e-ba69f35340af",
+       "suit": "tarokk",
+       "rank": "III",
+       "points": 1,
+       "card_type": "tarokk"
+      }
+     },
+     {
+      "player_position": 3,
+      "card": {
+       "id": "e79db764-f524-4c6f-85f6-0d0d0d55bfcd",
+       "suit": "tarokk",
+       "rank": "XVIII",
+       "points": 1,
+       "card_type": "tarokk"
+      }
+     }
+    ],
+    "winner": 3,
+    "winner_name": "Bot Pista",
+    "lead_suit": "tarokk"
+   },
+   {
+    "trick_number": 6,
+    "cards": [
+     {
+      "player_position": 3,
+      "card": {
+       "id": "72b4b699-c68a-430d-81c4-ae25f37e1c6f",
+       "suit": "hearts",
+       "rank": "10",
+       "points": 1,
+       "card_type": "suit"
+      }
+     },
+     {
+      "player_position": 0,
+      "card": {
+       "id": "1eee4d09-0da0-4c84-b68f-55921fcc3a93",
+       "suit": "tarokk",
+       "rank": "XIV",
+       "points": 1,
+       "card_type": "tarokk"
+      }
+     },
+     {
+      "player_position": 1,
+      "card": {
+       "id": "5e1e90b2-1003-43fa-8420-dc30c275ecdc",
+       "suit": "tarokk",
+       "rank": "XIX",
+       "points": 1,
+       "card_type": "tarokk"
+      }
+     },
+     {
+      "player_position": 2,
+      "card": {
+       "id": "d856a533-b144-42e2-848a-b91209e6584d",
+       "suit": "hearts",
+       "rank": "Q",
+       "points": 4,
+       "card_type": "suit"
+      }
+     }
+    ],
+    "winner": 1,
+    "winner_name": "Bot Jani",
+    "lead_suit": "hearts"
+   },
+   {
+    "trick_number": 7,
+    "cards": [
+     {
+      "player_position": 1,
+      "card": {
+       "id": "6db06cd5-9d72-4251-86cb-c6f485c55c91",
+       "suit": "tarokk",
+       "rank": "XXI",
+       "points": 5,
+       "card_type": "honour"
+      }
+     },
+     {
+      "player_position": 2,
+      "card": {
+       "id": "13ed00d0-f418-421f-bf1e-5fd929fcf287",
+       "suit": "spades",
+       "rank": "10",
+       "points": 1,
+       "card_type": "suit"
+      }
+     },
+     {
+      "player_position": 3,
+      "card": {
+       "id": "668fcfbc-660c-4425-8508-4a272eaec322",
+       "suit": "tarokk",
+       "rank": "XIII",
+       "points": 1,
+       "card_type": "tarokk"
+      }
+     },
+     {
+      "player_position": 0,
+      "card": {
+       "id": "5f0446ed-6865-42e0-af56-bc64eff46b5b",
+       "suit": "tarokk",
+       "rank": "XI",
+       "points": 1,
+       "card_type": "tarokk"
+      }
+     }
+    ],
+    "winner": 1,
+    "winner_name": "Bot Jani",
+    "lead_suit": "tarokk"
+   },
+   {
+    "trick_number": 8,
+    "cards": [
+     {
+      "player_position": 1,
+      "card": {
+       "id": "330f6747-958c-4939-80fd-18fe268cb998",
+       "suit": "tarokk",
+       "rank": "XX",
+       "points": 1,
+       "card_type": "tarokk"
+      }
+     },
+     {
+      "player_position": 2,
+      "card": {
+       "id": "7f6a1bf8-b8c3-441c-821e-d2eff78f5303",
+       "suit": "spades",
+       "rank": "C",
+       "points": 3,
+       "card_type": "suit"
+      }
+     },
+     {
+      "player_position": 3,
+      "card": {
+       "id": "35f96dc3-f6bc-4769-8120-1a7b85e67b2e",
+       "suit": "spades",
+       "rank": "J",
+       "points": 2,
+       "card_type": "suit"
+      }
+     },
+     {
+      "player_position": 0,
+      "card": {
+       "id": "ee783540-29cc-4960-977d-47a99ebdcfa0",
+       "suit": "tarokk",
+       "rank": "XVI",
+       "points": 1,
+       "card_type": "tarokk"
+      }
+     }
+    ],
+    "winner": 1,
+    "winner_name": "Bot Jani",
+    "lead_suit": "tarokk"
+   },
+   {
+    "trick_number": 9,
+    "cards": [
+     {
+      "player_position": 1,
+      "card": {
+       "id": "67feea22-44a5-4e0a-bd74-e1dfba0f4d79",
+       "suit": "tarokk",
+       "rank": "V",
+       "points": 1,
+       "card_type": "tarokk"
+      }
+     },
+     {
+      "player_position": 2,
+      "card": {
+       "id": "dc18b47e-0dd1-46bc-88b3-01322dcd4234",
+       "suit": "spades",
+       "rank": "K",
+       "points": 5,
+       "card_type": "king"
+      }
+     },
+     {
+      "player_position": 3,
+      "card": {
+       "id": "9e917493-c73b-41f2-a13d-0b406c3903d8",
+       "suit": "hearts",
+       "rank": "J",
+       "points": 2,
+       "card_type": "suit"
+      }
+     },
+     {
+      "player_position": 0,
+      "card": {
+       "id": "6f350cfa-5dc7-49fb-857d-5a8f4c88785d",
+       "suit": "tarokk",
+       "rank": "I",
+       "points": 5,
+       "card_type": "honour"
+      }
+     }
+    ],
+    "winner": 1,
+    "winner_name": "Bot Jani",
+    "lead_suit": "tarokk"
+   },
+   {
+    "trick_number": 10,
+    "cards": [
+     {
+      "player_position": 1,
+      "card": {
+       "id": "e3944c44-f54f-4253-92a3-339d5561ecbe",
+       "suit": "spades",
+       "rank": "Q",
+       "points": 4,
+       "card_type": "suit"
+      }
+     },
+     {
+      "player_position": 2,
+      "card": {
+       "id": "2e8803f7-c8d5-4e52-a319-0f62bddad084",
+       "suit": "hearts",
+       "rank": "K",
+       "points": 5,
+       "card_type": "king"
+      }
+     },
+     {
+      "player_position": 3,
+      "card": {
+       "id": "5fea2794-069d-4704-b06a-c20c9f563eac",
+       "suit": "hearts",
+       "rank": "C",
+       "points": 3,
+       "card_type": "suit"
+      }
+     },
+     {
+      "player_position": 0,
+      "card": {
+       "id": "2f796bf5-ce2c-494e-b6f9-f7115718e4bf",
+       "suit": "clubs",
+       "rank": "K",
+       "points": 5,
+       "card_type": "king"
+      }
+     }
+    ],
+    "winner": 1,
+    "winner_name": "Bot Jani",
+    "lead_suit": "spades"
+   }
+  ],
+  "players_who_discarded": [
+   3,
+   0,
+   1,
+   2
+  ],
+  "announcement_history": [
+   {
+    "player_position": 0,
+    "announcement_type": "pagat_ultimo",
+    "announced": true,
+    "contra": false,
+    "recontra": false,
+    "contra_by": null,
+    "recontra_by": null,
+    "points": 10,
+    "multiplier": 1
+   },
+   {
+    "player_position": 1,
+    "announcement_type": "four_kings",
+    "announced": true,
+    "contra": false,
+    "recontra": false,
+    "contra_by": null,
+    "recontra_by": null,
+    "points": 2,
+    "multiplier": 1
+   },
+   null,
+   null,
+   null
+  ],
+  "announcement_turn_log": [
+   {
+    "position": 0,
+    "passed": false
+   },
+   {
+    "position": 1,
+    "passed": false
+   },
+   {
+    "position": 2,
+    "passed": true
+   },
+   {
+    "position": 3,
+    "passed": true
+   },
+   {
+    "position": 0,
+    "passed": true
+   }
+  ],
+  "game_contra": false,
+  "game_contra_by": null,
+  "declarer_alone": false,
+  "hand_number": 19,
+  "invit": null,
+  "yielded_by": null,
+  "required_call": null,
+  "convention_partner": null,
+  "can_throw_in": false,
+  "called_card_discarded_by": null,
+  "xxi_catch_shown": false,
+  "winning_bid": {
+   "player_position": 0,
+   "bid_type": "three",
+   "game_value": 1,
+   "talon_cards": 3
+  }
+ },
+ "bot_decisions": [
+  {
+   "hand_number": 19,
+   "phase": "bidding",
+   "trick_number": 0,
+   "position": 3,
+   "action": "bid",
+   "payload": {
+    "bid_type": "pass"
+   },
+   "reason_key": "hint.bid.no_honour",
+   "reason_params": {},
+   "tree_route": "A1 → A2 → A30 → A32",
+   "route": [
+    {
+     "line": 124,
+     "check": "if not (has_skiz or has_xxi or has_pagat):",
+     "matched": true,
+     "box": "A1"
+    },
+    {
+     "line": 110,
+     "check": "if decision.payload[\"bid_type\"] == \"pass\" and \"pass\" not in view.valid_bids:",
+     "matched": false,
+     "box": "A30"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "hand_number": 19,
+   "phase": "bidding",
+   "trick_number": 0,
+   "position": 1,
+   "action": "bid",
+   "payload": {
+    "bid_type": "pass"
+   },
+   "reason_key": "hint.bid.no_honour",
+   "reason_params": {},
+   "tree_route": "A1 → A2 → A30 → A32",
+   "route": [
+    {
+     "line": 124,
+     "check": "if not (has_skiz or has_xxi or has_pagat):",
+     "matched": true,
+     "box": "A1"
+    },
+    {
+     "line": 110,
+     "check": "if decision.payload[\"bid_type\"] == \"pass\" and \"pass\" not in view.valid_bids:",
+     "matched": false,
+     "box": "A30"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "hand_number": 19,
+   "phase": "bidding",
+   "trick_number": 0,
+   "position": 2,
+   "action": "bid",
+   "payload": {
+    "bid_type": "pass"
+   },
+   "reason_key": "hint.bid.no_honour",
+   "reason_params": {},
+   "tree_route": "A1 → A2 → A30 → A32",
+   "route": [
+    {
+     "line": 124,
+     "check": "if not (has_skiz or has_xxi or has_pagat):",
+     "matched": true,
+     "box": "A1"
+    },
+    {
+     "line": 110,
+     "check": "if decision.payload[\"bid_type\"] == \"pass\" and \"pass\" not in view.valid_bids:",
+     "matched": false,
+     "box": "A30"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "hand_number": 19,
+   "phase": "discarding",
+   "trick_number": 0,
+   "position": 3,
+   "action": "discard",
+   "payload": {
+    "card_ids": [
+     "cc3ff730-b588-4809-a5d2-10ef03313c72"
+    ]
+   },
+   "reason_key": "hint.discard.suits",
+   "reason_params": {
+    "cards": [
+     "cc3ff730-b588-4809-a5d2-10ef03313c72"
+    ]
+   },
+   "tree_route": "D1 → D2",
+   "route": [
+    {
+     "line": 184,
+     "check": "if view.invit and view.invit[\"by\"] == view.position:",
+     "matched": false,
+     "box": "D1"
+    },
+    {
+     "line": 208,
+     "check": "if (\"skiz_weak_skart\" in TACTICS and view.holds(\"skiz\") and not view.holds(\"XXI\") and not (\"skiz_keep_called\" in TACTICS and expects_call) and len(view.tarokks) > SKIZ_HUNT_TAROKKS):",
+     "matched": false,
+     "box": "D2"
+    },
+    {
+     "line": 217,
+     "check": "if key is None:",
+     "matched": true
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "hand_number": 19,
+   "phase": "discarding",
+   "trick_number": 0,
+   "position": 1,
+   "action": "discard",
+   "payload": {
+    "card_ids": [
+     "ee012c68-b593-47d2-a724-b7f131fffb00"
+    ]
+   },
+   "reason_key": "hint.discard.suits",
+   "reason_params": {
+    "cards": [
+     "ee012c68-b593-47d2-a724-b7f131fffb00"
+    ]
+   },
+   "tree_route": "D1 → D2",
+   "route": [
+    {
+     "line": 184,
+     "check": "if view.invit and view.invit[\"by\"] == view.position:",
+     "matched": false,
+     "box": "D1"
+    },
+    {
+     "line": 208,
+     "check": "if (\"skiz_weak_skart\" in TACTICS and view.holds(\"skiz\") and not view.holds(\"XXI\") and not (\"skiz_keep_called\" in TACTICS and expects_call) and len(view.tarokks) > SKIZ_HUNT_TAROKKS):",
+     "matched": false,
+     "box": "D2"
+    },
+    {
+     "line": 217,
+     "check": "if key is None:",
+     "matched": true
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "hand_number": 19,
+   "phase": "discarding",
+   "trick_number": 0,
+   "position": 2,
+   "action": "discard",
+   "payload": {
+    "card_ids": [
+     "2bcccefe-57d1-4eaf-9c40-02e634188e73"
+    ]
+   },
+   "reason_key": "hint.discard.suits",
+   "reason_params": {
+    "cards": [
+     "2bcccefe-57d1-4eaf-9c40-02e634188e73"
+    ]
+   },
+   "tree_route": "D1 → D2",
+   "route": [
+    {
+     "line": 184,
+     "check": "if view.invit and view.invit[\"by\"] == view.position:",
+     "matched": false,
+     "box": "D1"
+    },
+    {
+     "line": 208,
+     "check": "if (\"skiz_weak_skart\" in TACTICS and view.holds(\"skiz\") and not view.holds(\"XXI\") and not (\"skiz_keep_called\" in TACTICS and expects_call) and len(view.tarokks) > SKIZ_HUNT_TAROKKS):",
+     "matched": false,
+     "box": "D2"
+    },
+    {
+     "line": 217,
+     "check": "if key is None:",
+     "matched": true
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "hand_number": 19,
+   "phase": "announcements",
+   "trick_number": 0,
+   "position": 1,
+   "action": "announce",
+   "payload": {
+    "announcement_types": [
+     "four_kings"
+    ]
+   },
+   "reason_key": "hint.announce.four_kings",
+   "reason_params": {
+    "count": 7
+   },
+   "tree_route": "B22 → B24 → B25 → B26 → B28 → B30 → B32 → B34 → B43 → B44 → B49 → B55",
+   "route": [
+    {
+     "line": 293,
+     "check": "if view.must_ulti:",
+     "matched": false,
+     "box": "B22"
+    },
+    {
+     "line": 299,
+     "check": "if pagat_only and not view.must_ulti:",
+     "matched": false
+    },
+    {
+     "line": 303,
+     "check": "if \"invit_trull\" in TACTICS and accepted_invit and (view.holds(\"skiz\") or view.holds(\"XXI\")):",
+     "matched": false
+    },
+    {
+     "line": 307,
+     "check": "if view.i_am_partner:",
+     "matched": true
+    },
+    {
+     "line": 308,
+     "check": "if tarokk_count >= 6:",
+     "matched": true,
+     "box": "B24"
+    },
+    {
+     "line": 310,
+     "check": "if \"partner_double\" in TACTICS and high >= 5:",
+     "matched": false,
+     "box": "B26"
+    },
+    {
+     "line": 317,
+     "check": "if view.holds(\"skiz\") and view.holds(\"XXI\"):",
+     "matched": false,
+     "box": "B28"
+    },
+    {
+     "line": 319,
+     "check": "elif (view.holds(\"skiz\") or view.holds(\"XXI\")) and not declarer_ulti:",
+     "matched": false,
+     "box": "B30"
+    },
+    {
+     "line": 323,
+     "check": "if (not any(w[0] == \"trull\" for w in wanted) and view.holds(\"skiz\") and view.holds(\"XXI\") and view.position == view.declarer_position):",
+     "matched": false
+    },
+    {
+     "line": 332,
+     "check": "if my_side_declares and view.holds(\"I\") and ulti_hand and not view.must_ulti and not pagat_only:",
+     "matched": false,
+     "box": "B32"
+    },
+    {
+     "line": 335,
+     "check": "if (\"signal_double\" in TACTICS and view.position == view.declarer_position and tarokk_count >= 6 and (view.holds(\"skiz\") or view.holds(\"XXI\")) and _signal_seat(view) is not None):",
+     "matched": false
+    },
+    {
+     "line": 343,
+     "check": "if declaration and (not my_side_declares or trull_called):",
+     "matched": false,
+     "box": "B34"
+    },
+    {
+     "line": 347,
+     "check": "if my_side_declares:",
+     "matched": true,
+     "box": "B43"
+    },
+    {
+     "line": 279,
+     "check": "if \"double_game\" in kinds or counted or ulti_chance:",
+     "matched": false,
+     "box": "B44"
+    },
+    {
+     "line": 349,
+     "check": "if not wanted and \"kontra\" in TACTICS:",
+     "matched": false,
+     "box": "B49"
+    },
+    {
+     "line": 365,
+     "check": "if not wanted:",
+     "matched": false
+    },
+    {
+     "line": 368,
+     "check": "if len(wanted) == 1:",
+     "matched": true
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "hand_number": 19,
+   "phase": "announcements",
+   "trick_number": 0,
+   "position": 2,
+   "action": "pass_announcement",
+   "payload": {},
+   "reason_key": "hint.announce.pass",
+   "reason_params": {},
+   "tree_route": "B37 → B43 → B49 → B39 → B50 → B52 → B54 → B39 → B50 → B52 → B54",
+   "route": [
+    {
+     "line": 293,
+     "check": "if view.must_ulti:",
+     "matched": false
+    },
+    {
+     "line": 299,
+     "check": "if pagat_only and not view.must_ulti:",
+     "matched": false
+    },
+    {
+     "line": 303,
+     "check": "if \"invit_trull\" in TACTICS and accepted_invit and (view.holds(\"skiz\") or view.holds(\"XXI\")):",
+     "matched": false
+    },
+    {
+     "line": 307,
+     "check": "if view.i_am_partner:",
+     "matched": false
+    },
+    {
+     "line": 323,
+     "check": "if (not any(w[0] == \"trull\" for w in wanted) and view.holds(\"skiz\") and view.holds(\"XXI\") and view.position == view.declarer_position):",
+     "matched": false
+    },
+    {
+     "line": 332,
+     "check": "if my_side_declares and view.holds(\"I\") and ulti_hand and not view.must_ulti and not pagat_only:",
+     "matched": false
+    },
+    {
+     "line": 335,
+     "check": "if (\"signal_double\" in TACTICS and view.position == view.declarer_position and tarokk_count >= 6 and (view.holds(\"skiz\") or view.holds(\"XXI\")) and _signal_seat(view) is not None):",
+     "matched": false
+    },
+    {
+     "line": 343,
+     "check": "if declaration and (not my_side_declares or trull_called):",
+     "matched": false,
+     "box": "B37"
+    },
+    {
+     "line": 347,
+     "check": "if my_side_declares:",
+     "matched": false,
+     "box": "B43"
+    },
+    {
+     "line": 349,
+     "check": "if not wanted and \"kontra\" in TACTICS:",
+     "matched": true,
+     "box": "B49"
+    },
+    {
+     "line": 352,
+     "check": "if a.contra or a.player_position not in foes:",
+     "matched": false
+    },
+    {
+     "line": 355,
+     "check": "if kind == \"four_kings\" and not my_side_declares and high >= KONTRA_KINGS_HIGH:",
+     "matched": false,
+     "box": "B39"
+    },
+    {
+     "line": 359,
+     "check": "if kind == \"four_kings\" and tarokk_count >= KONTRA_KINGS_TAROKKS and top >= 2:",
+     "matched": false,
+     "box": "B50"
+    },
+    {
+     "line": 362,
+     "check": "if kind == \"pagat_ultimo\" and tarokk_count >= KONTRA_ULTI_TAROKKS:",
+     "matched": false,
+     "box": "B52"
+    },
+    {
+     "line": 352,
+     "check": "if a.contra or a.player_position not in foes:",
+     "matched": false
+    },
+    {
+     "line": 355,
+     "check": "if kind == \"four_kings\" and not my_side_declares and high >= KONTRA_KINGS_HIGH:",
+     "matched": false,
+     "box": "B39"
+    },
+    {
+     "line": 359,
+     "check": "if kind == \"four_kings\" and tarokk_count >= KONTRA_KINGS_TAROKKS and top >= 2:",
+     "matched": false,
+     "box": "B50"
+    },
+    {
+     "line": 362,
+     "check": "if kind == \"pagat_ultimo\" and tarokk_count >= KONTRA_ULTI_TAROKKS:",
+     "matched": false,
+     "box": "B52"
+    },
+    {
+     "line": 365,
+     "check": "if not wanted:",
+     "matched": true
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "hand_number": 19,
+   "phase": "announcements",
+   "trick_number": 0,
+   "position": 3,
+   "action": "pass_announcement",
+   "payload": {},
+   "reason_key": "hint.announce.pass",
+   "reason_params": {},
+   "tree_route": "B37 → B43 → B49 → B39 → B50 → B52 → B54 → B39 → B50 → B52 → B54",
+   "route": [
+    {
+     "line": 293,
+     "check": "if view.must_ulti:",
+     "matched": false
+    },
+    {
+     "line": 299,
+     "check": "if pagat_only and not view.must_ulti:",
+     "matched": false
+    },
+    {
+     "line": 303,
+     "check": "if \"invit_trull\" in TACTICS and accepted_invit and (view.holds(\"skiz\") or view.holds(\"XXI\")):",
+     "matched": false
+    },
+    {
+     "line": 307,
+     "check": "if view.i_am_partner:",
+     "matched": false
+    },
+    {
+     "line": 323,
+     "check": "if (not any(w[0] == \"trull\" for w in wanted) and view.holds(\"skiz\") and view.holds(\"XXI\") and view.position == view.declarer_position):",
+     "matched": false
+    },
+    {
+     "line": 332,
+     "check": "if my_side_declares and view.holds(\"I\") and ulti_hand and not view.must_ulti and not pagat_only:",
+     "matched": false
+    },
+    {
+     "line": 335,
+     "check": "if (\"signal_double\" in TACTICS and view.position == view.declarer_position and tarokk_count >= 6 and (view.holds(\"skiz\") or view.holds(\"XXI\")) and _signal_seat(view) is not None):",
+     "matched": false
+    },
+    {
+     "line": 343,
+     "check": "if declaration and (not my_side_declares or trull_called):",
+     "matched": false,
+     "box": "B37"
+    },
+    {
+     "line": 347,
+     "check": "if my_side_declares:",
+     "matched": false,
+     "box": "B43"
+    },
+    {
+     "line": 349,
+     "check": "if not wanted and \"kontra\" in TACTICS:",
+     "matched": true,
+     "box": "B49"
+    },
+    {
+     "line": 352,
+     "check": "if a.contra or a.player_position not in foes:",
+     "matched": false
+    },
+    {
+     "line": 355,
+     "check": "if kind == \"four_kings\" and not my_side_declares and high >= KONTRA_KINGS_HIGH:",
+     "matched": false,
+     "box": "B39"
+    },
+    {
+     "line": 359,
+     "check": "if kind == \"four_kings\" and tarokk_count >= KONTRA_KINGS_TAROKKS and top >= 2:",
+     "matched": false,
+     "box": "B50"
+    },
+    {
+     "line": 362,
+     "check": "if kind == \"pagat_ultimo\" and tarokk_count >= KONTRA_ULTI_TAROKKS:",
+     "matched": false,
+     "box": "B52"
+    },
+    {
+     "line": 352,
+     "check": "if a.contra or a.player_position not in foes:",
+     "matched": false
+    },
+    {
+     "line": 355,
+     "check": "if kind == \"four_kings\" and not my_side_declares and high >= KONTRA_KINGS_HIGH:",
+     "matched": false,
+     "box": "B39"
+    },
+    {
+     "line": 359,
+     "check": "if kind == \"four_kings\" and tarokk_count >= KONTRA_KINGS_TAROKKS and top >= 2:",
+     "matched": false,
+     "box": "B50"
+    },
+    {
+     "line": 362,
+     "check": "if kind == \"pagat_ultimo\" and tarokk_count >= KONTRA_ULTI_TAROKKS:",
+     "matched": false,
+     "box": "B52"
+    },
+    {
+     "line": 365,
+     "check": "if not wanted:",
+     "matched": true
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "hand_number": 19,
+   "phase": "playing",
+   "trick_number": 1,
+   "position": 3,
+   "action": "play_card",
+   "payload": {
+    "card_id": "cda18191-1bb3-4393-aef4-d666c18dcfa3"
+   },
+   "reason_key": "hint.lead.partner_last_tarokk",
+   "reason_params": {
+    "card": "cda18191-1bb3-4393-aef4-d666c18dcfa3"
+   },
+   "tree_route": "C8 → C10 → C12 → C24 → C32 → C34 → C35",
+   "route": [
+    {
+     "line": 982,
+     "check": "if not view.current_trick:",
+     "matched": true
+    },
+    {
+     "line": 671,
+     "check": "if doomed_pagat:",
+     "matched": false,
+     "box": "C8"
+    },
+    {
+     "line": 675,
+     "check": "if pagat_card and _pagat_home_under_called(view, out):",
+     "matched": false,
+     "box": "C10"
+    },
+    {
+     "line": 679,
+     "check": "if _xxi_at_risk(view):",
+     "matched": false,
+     "box": "C12"
+    },
+    {
+     "line": 697,
+     "check": "if _hunting(view):",
+     "matched": false,
+     "box": "C24"
+    },
+    {
+     "line": 714,
+     "check": "if _announced(view, \"trull\") and view.declarer_position is not None and not view.on_declarer_side and low_suit:",
+     "matched": false
+    },
+    {
+     "line": 719,
+     "check": "if waiting_seat == (view.position + 3) % 4 and strong_tarokks():",
+     "matched": false,
+     "box": "C32"
+    },
+    {
+     "line": 723,
+     "check": "if (\"pagat_catch\" in TACTICS and _side_announced(view, {\"trull\"}) and PAGAT in out and len(plain_tarokks) >= 5 and strong_tarokks()):",
+     "matched": false
+    },
+    {
+     "line": 732,
+     "check": "if protecting and view.is_teammate((view.position + 3) % 4) and plain_tarokks:",
+     "matched": true,
+     "box": "C34"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "hand_number": 19,
+   "phase": "playing",
+   "trick_number": 1,
+   "position": 1,
+   "action": "play_card",
+   "payload": {
+    "card_id": "b0f7c842-50d6-4a20-9080-11f6f33fae7a"
+   },
+   "reason_key": "hint.follow.teammate_wins_low",
+   "reason_params": {
+    "card": "b0f7c842-50d6-4a20-9080-11f6f33fae7a"
+   },
+   "tree_route": "C166 → C169 → C171 → C173 → C175 → C177 → C179 → C180 → C182 → C204 → C205 → C207 → C209 → C211",
+   "route": [
+    {
+     "line": 982,
+     "check": "if not view.current_trick:",
+     "matched": false
+    },
+    {
+     "line": 797,
+     "check": "if len(legal) == 1:",
+     "matched": false,
+     "box": "C166"
+    },
+    {
+     "line": 806,
+     "check": "if bound not in seats_after or not (winner_card.is_tarokk() or all(c.is_tarokk() for c in legal)):",
+     "matched": true
+    },
+    {
+     "line": 817,
+     "check": "if at_risk and xxi and bound is not None and not foe_after and not early_long:",
+     "matched": false,
+     "box": "C169"
+    },
+    {
+     "line": 819,
+     "check": "if at_risk and xxi and not foe_after and not early_long:",
+     "matched": false,
+     "box": "C171"
+    },
+    {
+     "line": 824,
+     "check": "if skiz and any(_is(card, XXI) and not view.is_teammate(seat) for seat, card in trick):",
+     "matched": false,
+     "box": "C173"
+    },
+    {
+     "line": 828,
+     "check": "if doomed_pagat:",
+     "matched": false,
+     "box": "C175"
+    },
+    {
+     "line": 837,
+     "check": "if (\"show_called\" in TACTICS and called and view.i_am_partner and foe_after and not view.holds(\"skiz\") and not view.holds(\"XXI\") and lead_seat == view.declarer_position and lead_card.is_tarokk() and _",
+     "matched": false,
+     "box": "C177"
+    },
+    {
+     "line": 844,
+     "check": "if at_risk and foe_after:",
+     "matched": false,
+     "box": "C179"
+    },
+    {
+     "line": 848,
+     "check": "if _announced(view, \"pagat_ultimo\", by_me=True):",
+     "matched": false
+    },
+    {
+     "line": 860,
+     "check": "if at_risk and foe_after:",
+     "matched": false,
+     "box": "C180"
+    },
+    {
+     "line": 868,
+     "check": "if _hunting(view):",
+     "matched": false,
+     "box": "C182"
+    },
+    {
+     "line": 902,
+     "check": "if _announced(view, \"trull\"):",
+     "matched": false
+    },
+    {
+     "line": 933,
+     "check": "if view.is_teammate(winner_seat):",
+     "matched": true,
+     "box": "C204"
+    },
+    {
+     "line": 938,
+     "check": "if pagat and certain and not _announced(view, \"pagat_ultimo\", by_me=True):",
+     "matched": false,
+     "box": "C205"
+    },
+    {
+     "line": 940,
+     "check": "if hit_hard and not certain and not winner_card.is_tarokk():",
+     "matched": false,
+     "box": "C207"
+    },
+    {
+     "line": 945,
+     "check": "if suit_cards and (certain or \"safe_feed\" not in TACTICS):",
+     "matched": false,
+     "box": "C209"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "hand_number": 19,
+   "phase": "playing",
+   "trick_number": 1,
+   "position": 2,
+   "action": "play_card",
+   "payload": {
+    "card_id": "cf5679a2-9cfd-4c22-90b9-cea1605a6947"
+   },
+   "reason_key": "hint.follow.low",
+   "reason_params": {
+    "card": "cf5679a2-9cfd-4c22-90b9-cea1605a6947"
+   },
+   "tree_route": "C166 → C169 → C171 → C173 → C175 → C177 → C179 → C180 → C182 → C204 → C212 → C214 → C218",
+   "route": [
+    {
+     "line": 982,
+     "check": "if not view.current_trick:",
+     "matched": false
+    },
+    {
+     "line": 797,
+     "check": "if len(legal) == 1:",
+     "matched": false,
+     "box": "C166"
+    },
+    {
+     "line": 806,
+     "check": "if bound not in seats_after or not (winner_card.is_tarokk() or all(c.is_tarokk() for c in legal)):",
+     "matched": true
+    },
+    {
+     "line": 817,
+     "check": "if at_risk and xxi and bound is not None and not foe_after and not early_long:",
+     "matched": false,
+     "box": "C169"
+    },
+    {
+     "line": 819,
+     "check": "if at_risk and xxi and not foe_after and not early_long:",
+     "matched": false,
+     "box": "C171"
+    },
+    {
+     "line": 824,
+     "check": "if skiz and any(_is(card, XXI) and not view.is_teammate(seat) for seat, card in trick):",
+     "matched": false,
+     "box": "C173"
+    },
+    {
+     "line": 828,
+     "check": "if doomed_pagat:",
+     "matched": false,
+     "box": "C175"
+    },
+    {
+     "line": 837,
+     "check": "if (\"show_called\" in TACTICS and called and view.i_am_partner and foe_after and not view.holds(\"skiz\") and not view.holds(\"XXI\") and lead_seat == view.declarer_position and lead_card.is_tarokk() and _",
+     "matched": false,
+     "box": "C177"
+    },
+    {
+     "line": 844,
+     "check": "if at_risk and foe_after:",
+     "matched": false,
+     "box": "C179"
+    },
+    {
+     "line": 848,
+     "check": "if _announced(view, \"pagat_ultimo\", by_me=True):",
+     "matched": false
+    },
+    {
+     "line": 860,
+     "check": "if at_risk and foe_after:",
+     "matched": false,
+     "box": "C180"
+    },
+    {
+     "line": 868,
+     "check": "if _hunting(view):",
+     "matched": false,
+     "box": "C182"
+    },
+    {
+     "line": 902,
+     "check": "if _announced(view, \"trull\"):",
+     "matched": false
+    },
+    {
+     "line": 933,
+     "check": "if view.is_teammate(winner_seat):",
+     "matched": false,
+     "box": "C204"
+    },
+    {
+     "line": 952,
+     "check": "if not seats_after:",
+     "matched": true
+    },
+    {
+     "line": 956,
+     "check": "if hit_hard and last_winners:",
+     "matched": false,
+     "box": "C212"
+    },
+    {
+     "line": 964,
+     "check": "if (\"kurta\" in TACTICS and last_winners and trick_points < 5 and len(view.trick_history) < 4 and len(view.tarokks) >= 7 and any(view.is_teammate(seat) for seat in seats_after)):",
+     "matched": false,
+     "box": "C214"
+    },
+    {
+     "line": 968,
+     "check": "if last_winners and seats_after and not worth_it:",
+     "matched": false
+    },
+    {
+     "line": 972,
+     "check": "if last_winners and (not seats_after or worth_it):",
+     "matched": false,
+     "box": "C218"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "hand_number": 19,
+   "phase": "playing",
+   "trick_number": 2,
+   "position": 1,
+   "action": "play_card",
+   "payload": {
+    "card_id": "26828aae-bd23-453c-9607-5d7af3035ca2"
+   },
+   "reason_key": "hint.follow.teammate_wins_low",
+   "reason_params": {
+    "card": "26828aae-bd23-453c-9607-5d7af3035ca2"
+   },
+   "tree_route": "C166 → C169 → C171 → C173 → C175 → C177 → C179 → C180 → C182 → C204 → C205 → C207 → C209 → C211",
+   "route": [
+    {
+     "line": 982,
+     "check": "if not view.current_trick:",
+     "matched": false
+    },
+    {
+     "line": 797,
+     "check": "if len(legal) == 1:",
+     "matched": false,
+     "box": "C166"
+    },
+    {
+     "line": 806,
+     "check": "if bound not in seats_after or not (winner_card.is_tarokk() or all(c.is_tarokk() for c in legal)):",
+     "matched": true
+    },
+    {
+     "line": 817,
+     "check": "if at_risk and xxi and bound is not None and not foe_after and not early_long:",
+     "matched": false,
+     "box": "C169"
+    },
+    {
+     "line": 819,
+     "check": "if at_risk and xxi and not foe_after and not early_long:",
+     "matched": false,
+     "box": "C171"
+    },
+    {
+     "line": 824,
+     "check": "if skiz and any(_is(card, XXI) and not view.is_teammate(seat) for seat, card in trick):",
+     "matched": false,
+     "box": "C173"
+    },
+    {
+     "line": 828,
+     "check": "if doomed_pagat:",
+     "matched": false,
+     "box": "C175"
+    },
+    {
+     "line": 837,
+     "check": "if (\"show_called\" in TACTICS and called and view.i_am_partner and foe_after and not view.holds(\"skiz\") and not view.holds(\"XXI\") and lead_seat == view.declarer_position and lead_card.is_tarokk() and _",
+     "matched": false,
+     "box": "C177"
+    },
+    {
+     "line": 844,
+     "check": "if at_risk and foe_after:",
+     "matched": false,
+     "box": "C179"
+    },
+    {
+     "line": 848,
+     "check": "if _announced(view, \"pagat_ultimo\", by_me=True):",
+     "matched": false
+    },
+    {
+     "line": 860,
+     "check": "if at_risk and foe_after:",
+     "matched": false,
+     "box": "C180"
+    },
+    {
+     "line": 868,
+     "check": "if _hunting(view):",
+     "matched": false,
+     "box": "C182"
+    },
+    {
+     "line": 902,
+     "check": "if _announced(view, \"trull\"):",
+     "matched": false
+    },
+    {
+     "line": 933,
+     "check": "if view.is_teammate(winner_seat):",
+     "matched": true,
+     "box": "C204"
+    },
+    {
+     "line": 938,
+     "check": "if pagat and certain and not _announced(view, \"pagat_ultimo\", by_me=True):",
+     "matched": false,
+     "box": "C205"
+    },
+    {
+     "line": 940,
+     "check": "if hit_hard and not certain and not winner_card.is_tarokk():",
+     "matched": false,
+     "box": "C207"
+    },
+    {
+     "line": 945,
+     "check": "if suit_cards and (certain or \"safe_feed\" not in TACTICS):",
+     "matched": false,
+     "box": "C209"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "hand_number": 19,
+   "phase": "playing",
+   "trick_number": 2,
+   "position": 2,
+   "action": "play_card",
+   "payload": {
+    "card_id": "6a90fdc6-88d6-484b-bb28-19f10509821e"
+   },
+   "reason_key": "hint.follow.win_cheap",
+   "reason_params": {
+    "card": "6a90fdc6-88d6-484b-bb28-19f10509821e"
+   },
+   "tree_route": "C166 → C169 → C171 → C173 → C175 → C177 → C179 → C180 → C182 → C204 → C212 → C214 → C218 → C219 → C221",
+   "route": [
+    {
+     "line": 982,
+     "check": "if not view.current_trick:",
+     "matched": false
+    },
+    {
+     "line": 797,
+     "check": "if len(legal) == 1:",
+     "matched": false,
+     "box": "C166"
+    },
+    {
+     "line": 806,
+     "check": "if bound not in seats_after or not (winner_card.is_tarokk() or all(c.is_tarokk() for c in legal)):",
+     "matched": true
+    },
+    {
+     "line": 817,
+     "check": "if at_risk and xxi and bound is not None and not foe_after and not early_long:",
+     "matched": false,
+     "box": "C169"
+    },
+    {
+     "line": 819,
+     "check": "if at_risk and xxi and not foe_after and not early_long:",
+     "matched": false,
+     "box": "C171"
+    },
+    {
+     "line": 824,
+     "check": "if skiz and any(_is(card, XXI) and not view.is_teammate(seat) for seat, card in trick):",
+     "matched": false,
+     "box": "C173"
+    },
+    {
+     "line": 828,
+     "check": "if doomed_pagat:",
+     "matched": false,
+     "box": "C175"
+    },
+    {
+     "line": 837,
+     "check": "if (\"show_called\" in TACTICS and called and view.i_am_partner and foe_after and not view.holds(\"skiz\") and not view.holds(\"XXI\") and lead_seat == view.declarer_position and lead_card.is_tarokk() and _",
+     "matched": false,
+     "box": "C177"
+    },
+    {
+     "line": 844,
+     "check": "if at_risk and foe_after:",
+     "matched": false,
+     "box": "C179"
+    },
+    {
+     "line": 848,
+     "check": "if _announced(view, \"pagat_ultimo\", by_me=True):",
+     "matched": false
+    },
+    {
+     "line": 860,
+     "check": "if at_risk and foe_after:",
+     "matched": false,
+     "box": "C180"
+    },
+    {
+     "line": 868,
+     "check": "if _hunting(view):",
+     "matched": false,
+     "box": "C182"
+    },
+    {
+     "line": 902,
+     "check": "if _announced(view, \"trull\"):",
+     "matched": false
+    },
+    {
+     "line": 933,
+     "check": "if view.is_teammate(winner_seat):",
+     "matched": false,
+     "box": "C204"
+    },
+    {
+     "line": 952,
+     "check": "if not seats_after:",
+     "matched": false
+    },
+    {
+     "line": 956,
+     "check": "if hit_hard and last_winners:",
+     "matched": false,
+     "box": "C212"
+    },
+    {
+     "line": 964,
+     "check": "if (\"kurta\" in TACTICS and last_winners and trick_points < 5 and len(view.trick_history) < 4 and len(view.tarokks) >= 7 and any(view.is_teammate(seat) for seat in seats_after)):",
+     "matched": false,
+     "box": "C214"
+    },
+    {
+     "line": 968,
+     "check": "if last_winners and seats_after and not worth_it:",
+     "matched": false
+    },
+    {
+     "line": 972,
+     "check": "if last_winners and (not seats_after or worth_it):",
+     "matched": true,
+     "box": "C218"
+    },
+    {
+     "line": 973,
+     "check": "if not seats_after and pagat and pagat in last_winners:",
+     "matched": false,
+     "box": "C219"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "hand_number": 19,
+   "phase": "playing",
+   "trick_number": 2,
+   "position": 3,
+   "action": "play_card",
+   "payload": {
+    "card_id": "dfb777b5-b6f5-4cb1-88c6-50a1bbf76474"
+   },
+   "reason_key": "hint.follow.teammate_wins_low",
+   "reason_params": {
+    "card": "dfb777b5-b6f5-4cb1-88c6-50a1bbf76474"
+   },
+   "tree_route": "C166 → C169 → C171 → C173 → C175 → C177 → C179 → C180 → C182 → C204 → C205 → C207 → C209 → C211",
+   "route": [
+    {
+     "line": 982,
+     "check": "if not view.current_trick:",
+     "matched": false
+    },
+    {
+     "line": 797,
+     "check": "if len(legal) == 1:",
+     "matched": false,
+     "box": "C166"
+    },
+    {
+     "line": 806,
+     "check": "if bound not in seats_after or not (winner_card.is_tarokk() or all(c.is_tarokk() for c in legal)):",
+     "matched": true
+    },
+    {
+     "line": 817,
+     "check": "if at_risk and xxi and bound is not None and not foe_after and not early_long:",
+     "matched": false,
+     "box": "C169"
+    },
+    {
+     "line": 819,
+     "check": "if at_risk and xxi and not foe_after and not early_long:",
+     "matched": false,
+     "box": "C171"
+    },
+    {
+     "line": 824,
+     "check": "if skiz and any(_is(card, XXI) and not view.is_teammate(seat) for seat, card in trick):",
+     "matched": false,
+     "box": "C173"
+    },
+    {
+     "line": 828,
+     "check": "if doomed_pagat:",
+     "matched": false,
+     "box": "C175"
+    },
+    {
+     "line": 837,
+     "check": "if (\"show_called\" in TACTICS and called and view.i_am_partner and foe_after and not view.holds(\"skiz\") and not view.holds(\"XXI\") and lead_seat == view.declarer_position and lead_card.is_tarokk() and _",
+     "matched": false,
+     "box": "C177"
+    },
+    {
+     "line": 844,
+     "check": "if at_risk and foe_after:",
+     "matched": false,
+     "box": "C179"
+    },
+    {
+     "line": 848,
+     "check": "if _announced(view, \"pagat_ultimo\", by_me=True):",
+     "matched": false
+    },
+    {
+     "line": 860,
+     "check": "if at_risk and foe_after:",
+     "matched": false,
+     "box": "C180"
+    },
+    {
+     "line": 868,
+     "check": "if _hunting(view):",
+     "matched": false,
+     "box": "C182"
+    },
+    {
+     "line": 902,
+     "check": "if _announced(view, \"trull\"):",
+     "matched": false
+    },
+    {
+     "line": 933,
+     "check": "if view.is_teammate(winner_seat):",
+     "matched": true,
+     "box": "C204"
+    },
+    {
+     "line": 938,
+     "check": "if pagat and certain and not _announced(view, \"pagat_ultimo\", by_me=True):",
+     "matched": false,
+     "box": "C205"
+    },
+    {
+     "line": 940,
+     "check": "if hit_hard and not certain and not winner_card.is_tarokk():",
+     "matched": false,
+     "box": "C207"
+    },
+    {
+     "line": 945,
+     "check": "if suit_cards and (certain or \"safe_feed\" not in TACTICS):",
+     "matched": false,
+     "box": "C209"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "hand_number": 19,
+   "phase": "playing",
+   "trick_number": 3,
+   "position": 2,
+   "action": "play_card",
+   "payload": {
+    "card_id": "c57fe5be-6fb8-4263-8809-57a920393802"
+   },
+   "reason_key": "hint.lead.kings_suit",
+   "reason_params": {
+    "card": "c57fe5be-6fb8-4263-8809-57a920393802"
+   },
+   "tree_route": "C111 → C113 → C115 → C127 → C135 → C138 → C140 → C142 → C143",
+   "route": [
+    {
+     "line": 982,
+     "check": "if not view.current_trick:",
+     "matched": true
+    },
+    {
+     "line": 671,
+     "check": "if doomed_pagat:",
+     "matched": false,
+     "box": "C111"
+    },
+    {
+     "line": 675,
+     "check": "if pagat_card and _pagat_home_under_called(view, out):",
+     "matched": false,
+     "box": "C113"
+    },
+    {
+     "line": 679,
+     "check": "if _xxi_at_risk(view):",
+     "matched": false,
+     "box": "C115"
+    },
+    {
+     "line": 697,
+     "check": "if _hunting(view):",
+     "matched": false,
+     "box": "C127"
+    },
+    {
+     "line": 714,
+     "check": "if _announced(view, \"trull\") and view.declarer_position is not None and not view.on_declarer_side and low_suit:",
+     "matched": false,
+     "box": "C135"
+    },
+    {
+     "line": 719,
+     "check": "if waiting_seat == (view.position + 3) % 4 and strong_tarokks():",
+     "matched": false,
+     "box": "C138"
+    },
+    {
+     "line": 723,
+     "check": "if (\"pagat_catch\" in TACTICS and _side_announced(view, {\"trull\"}) and PAGAT in out and len(plain_tarokks) >= 5 and strong_tarokks()):",
+     "matched": false,
+     "box": "C140"
+    },
+    {
+     "line": 732,
+     "check": "if protecting and view.is_teammate((view.position + 3) % 4) and plain_tarokks:",
+     "matched": false
+    },
+    {
+     "line": 737,
+     "check": "if kings_bid and defender and enemy_suit:",
+     "matched": true,
+     "box": "C142"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "hand_number": 19,
+   "phase": "playing",
+   "trick_number": 3,
+   "position": 3,
+   "action": "play_card",
+   "payload": {
+    "card_id": "53c44c65-382b-4a62-8aa8-baec45b855d5"
+   },
+   "reason_key": "hint.follow.only_card",
+   "reason_params": {
+    "card": "53c44c65-382b-4a62-8aa8-baec45b855d5"
+   },
+   "tree_route": "C166 → C167",
+   "route": [
+    {
+     "line": 982,
+     "check": "if not view.current_trick:",
+     "matched": false
+    },
+    {
+     "line": 797,
+     "check": "if len(legal) == 1:",
+     "matched": true,
+     "box": "C166"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "hand_number": 19,
+   "phase": "playing",
+   "trick_number": 3,
+   "position": 1,
+   "action": "play_card",
+   "payload": {
+    "card_id": "5e4b9410-0fb4-4089-85a9-7f09e1c5c19a"
+   },
+   "reason_key": "hint.follow.only_card",
+   "reason_params": {
+    "card": "5e4b9410-0fb4-4089-85a9-7f09e1c5c19a"
+   },
+   "tree_route": "C166 → C167",
+   "route": [
+    {
+     "line": 982,
+     "check": "if not view.current_trick:",
+     "matched": false
+    },
+    {
+     "line": 797,
+     "check": "if len(legal) == 1:",
+     "matched": true,
+     "box": "C166"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "hand_number": 19,
+   "phase": "playing",
+   "trick_number": 4,
+   "position": 1,
+   "action": "play_card",
+   "payload": {
+    "card_id": "28e6a5ed-c466-47b7-9392-6608b204ba32"
+   },
+   "reason_key": "hint.follow.teammate_wins_low",
+   "reason_params": {
+    "card": "28e6a5ed-c466-47b7-9392-6608b204ba32"
+   },
+   "tree_route": "C166 → C169 → C171 → C173 → C175 → C177 → C179 → C180 → C182 → C204 → C205 → C207 → C209 → C211",
+   "route": [
+    {
+     "line": 982,
+     "check": "if not view.current_trick:",
+     "matched": false
+    },
+    {
+     "line": 797,
+     "check": "if len(legal) == 1:",
+     "matched": false,
+     "box": "C166"
+    },
+    {
+     "line": 806,
+     "check": "if bound not in seats_after or not (winner_card.is_tarokk() or all(c.is_tarokk() for c in legal)):",
+     "matched": true
+    },
+    {
+     "line": 817,
+     "check": "if at_risk and xxi and bound is not None and not foe_after and not early_long:",
+     "matched": false,
+     "box": "C169"
+    },
+    {
+     "line": 819,
+     "check": "if at_risk and xxi and not foe_after and not early_long:",
+     "matched": false,
+     "box": "C171"
+    },
+    {
+     "line": 824,
+     "check": "if skiz and any(_is(card, XXI) and not view.is_teammate(seat) for seat, card in trick):",
+     "matched": false,
+     "box": "C173"
+    },
+    {
+     "line": 828,
+     "check": "if doomed_pagat:",
+     "matched": false,
+     "box": "C175"
+    },
+    {
+     "line": 837,
+     "check": "if (\"show_called\" in TACTICS and called and view.i_am_partner and foe_after and not view.holds(\"skiz\") and not view.holds(\"XXI\") and lead_seat == view.declarer_position and lead_card.is_tarokk() and _",
+     "matched": false,
+     "box": "C177"
+    },
+    {
+     "line": 844,
+     "check": "if at_risk and foe_after:",
+     "matched": false,
+     "box": "C179"
+    },
+    {
+     "line": 848,
+     "check": "if _announced(view, \"pagat_ultimo\", by_me=True):",
+     "matched": false
+    },
+    {
+     "line": 860,
+     "check": "if at_risk and foe_after:",
+     "matched": false,
+     "box": "C180"
+    },
+    {
+     "line": 868,
+     "check": "if _hunting(view):",
+     "matched": false,
+     "box": "C182"
+    },
+    {
+     "line": 902,
+     "check": "if _announced(view, \"trull\"):",
+     "matched": false
+    },
+    {
+     "line": 933,
+     "check": "if view.is_teammate(winner_seat):",
+     "matched": true,
+     "box": "C204"
+    },
+    {
+     "line": 938,
+     "check": "if pagat and certain and not _announced(view, \"pagat_ultimo\", by_me=True):",
+     "matched": false,
+     "box": "C205"
+    },
+    {
+     "line": 940,
+     "check": "if hit_hard and not certain and not winner_card.is_tarokk():",
+     "matched": false,
+     "box": "C207"
+    },
+    {
+     "line": 945,
+     "check": "if suit_cards and (certain or \"safe_feed\" not in TACTICS):",
+     "matched": false,
+     "box": "C209"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "hand_number": 19,
+   "phase": "playing",
+   "trick_number": 4,
+   "position": 2,
+   "action": "play_card",
+   "payload": {
+    "card_id": "e96e9e5c-56b9-4fbf-807e-ba69f35340af"
+   },
+   "reason_key": "hint.follow.only_card",
+   "reason_params": {
+    "card": "e96e9e5c-56b9-4fbf-807e-ba69f35340af"
+   },
+   "tree_route": "C166 → C167",
+   "route": [
+    {
+     "line": 982,
+     "check": "if not view.current_trick:",
+     "matched": false
+    },
+    {
+     "line": 797,
+     "check": "if len(legal) == 1:",
+     "matched": true,
+     "box": "C166"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "hand_number": 19,
+   "phase": "playing",
+   "trick_number": 4,
+   "position": 3,
+   "action": "play_card",
+   "payload": {
+    "card_id": "e79db764-f524-4c6f-85f6-0d0d0d55bfcd"
+   },
+   "reason_key": "hint.follow.win_cheap",
+   "reason_params": {
+    "card": "e79db764-f524-4c6f-85f6-0d0d0d55bfcd"
+   },
+   "tree_route": "C166 → C169 → C171 → C173 → C175 → C177 → C179 → C180 → C182 → C204 → C212 → C214 → C218 → C219 → C221",
+   "route": [
+    {
+     "line": 982,
+     "check": "if not view.current_trick:",
+     "matched": false
+    },
+    {
+     "line": 797,
+     "check": "if len(legal) == 1:",
+     "matched": false,
+     "box": "C166"
+    },
+    {
+     "line": 806,
+     "check": "if bound not in seats_after or not (winner_card.is_tarokk() or all(c.is_tarokk() for c in legal)):",
+     "matched": true
+    },
+    {
+     "line": 817,
+     "check": "if at_risk and xxi and bound is not None and not foe_after and not early_long:",
+     "matched": false,
+     "box": "C169"
+    },
+    {
+     "line": 819,
+     "check": "if at_risk and xxi and not foe_after and not early_long:",
+     "matched": false,
+     "box": "C171"
+    },
+    {
+     "line": 824,
+     "check": "if skiz and any(_is(card, XXI) and not view.is_teammate(seat) for seat, card in trick):",
+     "matched": false,
+     "box": "C173"
+    },
+    {
+     "line": 828,
+     "check": "if doomed_pagat:",
+     "matched": false,
+     "box": "C175"
+    },
+    {
+     "line": 837,
+     "check": "if (\"show_called\" in TACTICS and called and view.i_am_partner and foe_after and not view.holds(\"skiz\") and not view.holds(\"XXI\") and lead_seat == view.declarer_position and lead_card.is_tarokk() and _",
+     "matched": false,
+     "box": "C177"
+    },
+    {
+     "line": 844,
+     "check": "if at_risk and foe_after:",
+     "matched": false,
+     "box": "C179"
+    },
+    {
+     "line": 848,
+     "check": "if _announced(view, \"pagat_ultimo\", by_me=True):",
+     "matched": false
+    },
+    {
+     "line": 860,
+     "check": "if at_risk and foe_after:",
+     "matched": false,
+     "box": "C180"
+    },
+    {
+     "line": 868,
+     "check": "if _hunting(view):",
+     "matched": false,
+     "box": "C182"
+    },
+    {
+     "line": 902,
+     "check": "if _announced(view, \"trull\"):",
+     "matched": false
+    },
+    {
+     "line": 933,
+     "check": "if view.is_teammate(winner_seat):",
+     "matched": false,
+     "box": "C204"
+    },
+    {
+     "line": 952,
+     "check": "if not seats_after:",
+     "matched": true
+    },
+    {
+     "line": 956,
+     "check": "if hit_hard and last_winners:",
+     "matched": false,
+     "box": "C212"
+    },
+    {
+     "line": 964,
+     "check": "if (\"kurta\" in TACTICS and last_winners and trick_points < 5 and len(view.trick_history) < 4 and len(view.tarokks) >= 7 and any(view.is_teammate(seat) for seat in seats_after)):",
+     "matched": false,
+     "box": "C214"
+    },
+    {
+     "line": 968,
+     "check": "if last_winners and seats_after and not worth_it:",
+     "matched": false
+    },
+    {
+     "line": 972,
+     "check": "if last_winners and (not seats_after or worth_it):",
+     "matched": true,
+     "box": "C218"
+    },
+    {
+     "line": 973,
+     "check": "if not seats_after and pagat and pagat in last_winners:",
+     "matched": false,
+     "box": "C219"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "hand_number": 19,
+   "phase": "playing",
+   "trick_number": 5,
+   "position": 3,
+   "action": "play_card",
+   "payload": {
+    "card_id": "72b4b699-c68a-430d-81c4-ae25f37e1c6f"
+   },
+   "reason_key": "hint.lead.kings_suit",
+   "reason_params": {
+    "card": "72b4b699-c68a-430d-81c4-ae25f37e1c6f"
+   },
+   "tree_route": "C111 → C113 → C115 → C127 → C135 → C138 → C140 → C142 → C143",
+   "route": [
+    {
+     "line": 982,
+     "check": "if not view.current_trick:",
+     "matched": true
+    },
+    {
+     "line": 671,
+     "check": "if doomed_pagat:",
+     "matched": false,
+     "box": "C111"
+    },
+    {
+     "line": 675,
+     "check": "if pagat_card and _pagat_home_under_called(view, out):",
+     "matched": false,
+     "box": "C113"
+    },
+    {
+     "line": 679,
+     "check": "if _xxi_at_risk(view):",
+     "matched": false,
+     "box": "C115"
+    },
+    {
+     "line": 697,
+     "check": "if _hunting(view):",
+     "matched": false,
+     "box": "C127"
+    },
+    {
+     "line": 714,
+     "check": "if _announced(view, \"trull\") and view.declarer_position is not None and not view.on_declarer_side and low_suit:",
+     "matched": false,
+     "box": "C135"
+    },
+    {
+     "line": 719,
+     "check": "if waiting_seat == (view.position + 3) % 4 and strong_tarokks():",
+     "matched": false,
+     "box": "C138"
+    },
+    {
+     "line": 723,
+     "check": "if (\"pagat_catch\" in TACTICS and _side_announced(view, {\"trull\"}) and PAGAT in out and len(plain_tarokks) >= 5 and strong_tarokks()):",
+     "matched": false,
+     "box": "C140"
+    },
+    {
+     "line": 732,
+     "check": "if protecting and view.is_teammate((view.position + 3) % 4) and plain_tarokks:",
+     "matched": false
+    },
+    {
+     "line": 737,
+     "check": "if kings_bid and defender and enemy_suit:",
+     "matched": true,
+     "box": "C142"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "hand_number": 19,
+   "phase": "playing",
+   "trick_number": 5,
+   "position": 1,
+   "action": "play_card",
+   "payload": {
+    "card_id": "5e1e90b2-1003-43fa-8420-dc30c275ecdc"
+   },
+   "reason_key": "hint.follow.teammate_wins_low",
+   "reason_params": {
+    "card": "5e1e90b2-1003-43fa-8420-dc30c275ecdc"
+   },
+   "tree_route": "C166 → C169 → C171 → C173 → C175 → C177 → C179 → C180 → C182 → C204 → C205 → C207 → C209 → C211",
+   "route": [
+    {
+     "line": 982,
+     "check": "if not view.current_trick:",
+     "matched": false
+    },
+    {
+     "line": 797,
+     "check": "if len(legal) == 1:",
+     "matched": false,
+     "box": "C166"
+    },
+    {
+     "line": 806,
+     "check": "if bound not in seats_after or not (winner_card.is_tarokk() or all(c.is_tarokk() for c in legal)):",
+     "matched": true
+    },
+    {
+     "line": 817,
+     "check": "if at_risk and xxi and bound is not None and not foe_after and not early_long:",
+     "matched": false,
+     "box": "C169"
+    },
+    {
+     "line": 819,
+     "check": "if at_risk and xxi and not foe_after and not early_long:",
+     "matched": false,
+     "box": "C171"
+    },
+    {
+     "line": 824,
+     "check": "if skiz and any(_is(card, XXI) and not view.is_teammate(seat) for seat, card in trick):",
+     "matched": false,
+     "box": "C173"
+    },
+    {
+     "line": 828,
+     "check": "if doomed_pagat:",
+     "matched": false,
+     "box": "C175"
+    },
+    {
+     "line": 837,
+     "check": "if (\"show_called\" in TACTICS and called and view.i_am_partner and foe_after and not view.holds(\"skiz\") and not view.holds(\"XXI\") and lead_seat == view.declarer_position and lead_card.is_tarokk() and _",
+     "matched": false,
+     "box": "C177"
+    },
+    {
+     "line": 844,
+     "check": "if at_risk and foe_after:",
+     "matched": false,
+     "box": "C179"
+    },
+    {
+     "line": 848,
+     "check": "if _announced(view, \"pagat_ultimo\", by_me=True):",
+     "matched": false
+    },
+    {
+     "line": 860,
+     "check": "if at_risk and foe_after:",
+     "matched": false,
+     "box": "C180"
+    },
+    {
+     "line": 868,
+     "check": "if _hunting(view):",
+     "matched": false,
+     "box": "C182"
+    },
+    {
+     "line": 902,
+     "check": "if _announced(view, \"trull\"):",
+     "matched": false
+    },
+    {
+     "line": 933,
+     "check": "if view.is_teammate(winner_seat):",
+     "matched": true,
+     "box": "C204"
+    },
+    {
+     "line": 938,
+     "check": "if pagat and certain and not _announced(view, \"pagat_ultimo\", by_me=True):",
+     "matched": false,
+     "box": "C205"
+    },
+    {
+     "line": 940,
+     "check": "if hit_hard and not certain and not winner_card.is_tarokk():",
+     "matched": false,
+     "box": "C207"
+    },
+    {
+     "line": 945,
+     "check": "if suit_cards and (certain or \"safe_feed\" not in TACTICS):",
+     "matched": false,
+     "box": "C209"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "hand_number": 19,
+   "phase": "playing",
+   "trick_number": 5,
+   "position": 2,
+   "action": "play_card",
+   "payload": {
+    "card_id": "d856a533-b144-42e2-848a-b91209e6584d"
+   },
+   "reason_key": "hint.follow.low",
+   "reason_params": {
+    "card": "d856a533-b144-42e2-848a-b91209e6584d"
+   },
+   "tree_route": "C166 → C169 → C171 → C173 → C175 → C177 → C179 → C180 → C182 → C204 → C212 → C214 → C218",
+   "route": [
+    {
+     "line": 982,
+     "check": "if not view.current_trick:",
+     "matched": false
+    },
+    {
+     "line": 797,
+     "check": "if len(legal) == 1:",
+     "matched": false,
+     "box": "C166"
+    },
+    {
+     "line": 806,
+     "check": "if bound not in seats_after or not (winner_card.is_tarokk() or all(c.is_tarokk() for c in legal)):",
+     "matched": true
+    },
+    {
+     "line": 817,
+     "check": "if at_risk and xxi and bound is not None and not foe_after and not early_long:",
+     "matched": false,
+     "box": "C169"
+    },
+    {
+     "line": 819,
+     "check": "if at_risk and xxi and not foe_after and not early_long:",
+     "matched": false,
+     "box": "C171"
+    },
+    {
+     "line": 824,
+     "check": "if skiz and any(_is(card, XXI) and not view.is_teammate(seat) for seat, card in trick):",
+     "matched": false,
+     "box": "C173"
+    },
+    {
+     "line": 828,
+     "check": "if doomed_pagat:",
+     "matched": false,
+     "box": "C175"
+    },
+    {
+     "line": 837,
+     "check": "if (\"show_called\" in TACTICS and called and view.i_am_partner and foe_after and not view.holds(\"skiz\") and not view.holds(\"XXI\") and lead_seat == view.declarer_position and lead_card.is_tarokk() and _",
+     "matched": false,
+     "box": "C177"
+    },
+    {
+     "line": 844,
+     "check": "if at_risk and foe_after:",
+     "matched": false,
+     "box": "C179"
+    },
+    {
+     "line": 848,
+     "check": "if _announced(view, \"pagat_ultimo\", by_me=True):",
+     "matched": false
+    },
+    {
+     "line": 860,
+     "check": "if at_risk and foe_after:",
+     "matched": false,
+     "box": "C180"
+    },
+    {
+     "line": 868,
+     "check": "if _hunting(view):",
+     "matched": false,
+     "box": "C182"
+    },
+    {
+     "line": 902,
+     "check": "if _announced(view, \"trull\"):",
+     "matched": false
+    },
+    {
+     "line": 933,
+     "check": "if view.is_teammate(winner_seat):",
+     "matched": false,
+     "box": "C204"
+    },
+    {
+     "line": 952,
+     "check": "if not seats_after:",
+     "matched": true
+    },
+    {
+     "line": 956,
+     "check": "if hit_hard and last_winners:",
+     "matched": false,
+     "box": "C212"
+    },
+    {
+     "line": 964,
+     "check": "if (\"kurta\" in TACTICS and last_winners and trick_points < 5 and len(view.trick_history) < 4 and len(view.tarokks) >= 7 and any(view.is_teammate(seat) for seat in seats_after)):",
+     "matched": false,
+     "box": "C214"
+    },
+    {
+     "line": 968,
+     "check": "if last_winners and seats_after and not worth_it:",
+     "matched": false
+    },
+    {
+     "line": 972,
+     "check": "if last_winners and (not seats_after or worth_it):",
+     "matched": false,
+     "box": "C218"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "hand_number": 19,
+   "phase": "playing",
+   "trick_number": 6,
+   "position": 1,
+   "action": "play_card",
+   "payload": {
+    "card_id": "6db06cd5-9d72-4251-86cb-c6f485c55c91"
+   },
+   "reason_key": "hint.lead.ulti_support",
+   "reason_params": {
+    "card": "6db06cd5-9d72-4251-86cb-c6f485c55c91"
+   },
+   "tree_route": "C111 → C113 → C115 → C127 → C135 → C138 → C140 → C142 → C145 → C147 → C153 → C155 → C156",
+   "route": [
+    {
+     "line": 982,
+     "check": "if not view.current_trick:",
+     "matched": true
+    },
+    {
+     "line": 671,
+     "check": "if doomed_pagat:",
+     "matched": false,
+     "box": "C111"
+    },
+    {
+     "line": 675,
+     "check": "if pagat_card and _pagat_home_under_called(view, out):",
+     "matched": false,
+     "box": "C113"
+    },
+    {
+     "line": 679,
+     "check": "if _xxi_at_risk(view):",
+     "matched": false,
+     "box": "C115"
+    },
+    {
+     "line": 697,
+     "check": "if _hunting(view):",
+     "matched": false,
+     "box": "C127"
+    },
+    {
+     "line": 714,
+     "check": "if _announced(view, \"trull\") and view.declarer_position is not None and not view.on_declarer_side and low_suit:",
+     "matched": false,
+     "box": "C135"
+    },
+    {
+     "line": 719,
+     "check": "if waiting_seat == (view.position + 3) % 4 and strong_tarokks():",
+     "matched": false,
+     "box": "C138"
+    },
+    {
+     "line": 723,
+     "check": "if (\"pagat_catch\" in TACTICS and _side_announced(view, {\"trull\"}) and PAGAT in out and len(plain_tarokks) >= 5 and strong_tarokks()):",
+     "matched": false,
+     "box": "C140"
+    },
+    {
+     "line": 732,
+     "check": "if protecting and view.is_teammate((view.position + 3) % 4) and plain_tarokks:",
+     "matched": false
+    },
+    {
+     "line": 737,
+     "check": "if kings_bid and defender and enemy_suit:",
+     "matched": false,
+     "box": "C142"
+    },
+    {
+     "line": 741,
+     "check": "if defender and (xxi_played(view) or _skiz_played(view)) and low_suit:",
+     "matched": false,
+     "box": "C145"
+    },
+    {
+     "line": 744,
+     "check": "if protecting and low_suit:",
+     "matched": false
+    },
+    {
+     "line": 749,
+     "check": "if _announced(view, \"pagat_ultimo\", by_me=True) and view.holds(\"I\"):",
+     "matched": false,
+     "box": "C147"
+    },
+    {
+     "line": 765,
+     "check": "if ulti_against and len(plain_tarokks) == 1 and low_suit:",
+     "matched": false,
+     "box": "C153"
+    },
+    {
+     "line": 770,
+     "check": "if (\"ulti_support\" in TACTICS and len(plain_tarokks) >= 2 and out and any( a.announcement_type.value == \"pagat_ultimo\" and a.player_position in mates for a in view.announcements)):",
+     "matched": true,
+     "box": "C155"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "hand_number": 19,
+   "phase": "playing",
+   "trick_number": 6,
+   "position": 2,
+   "action": "play_card",
+   "payload": {
+    "card_id": "13ed00d0-f418-421f-bf1e-5fd929fcf287"
+   },
+   "reason_key": "hint.follow.low",
+   "reason_params": {
+    "card": "13ed00d0-f418-421f-bf1e-5fd929fcf287"
+   },
+   "tree_route": "C166 → C169 → C171 → C173 → C175 → C177 → C179 → C180 → C182 → C204 → C212 → C214 → C218",
+   "route": [
+    {
+     "line": 982,
+     "check": "if not view.current_trick:",
+     "matched": false
+    },
+    {
+     "line": 797,
+     "check": "if len(legal) == 1:",
+     "matched": false,
+     "box": "C166"
+    },
+    {
+     "line": 806,
+     "check": "if bound not in seats_after or not (winner_card.is_tarokk() or all(c.is_tarokk() for c in legal)):",
+     "matched": true
+    },
+    {
+     "line": 817,
+     "check": "if at_risk and xxi and bound is not None and not foe_after and not early_long:",
+     "matched": false,
+     "box": "C169"
+    },
+    {
+     "line": 819,
+     "check": "if at_risk and xxi and not foe_after and not early_long:",
+     "matched": false,
+     "box": "C171"
+    },
+    {
+     "line": 824,
+     "check": "if skiz and any(_is(card, XXI) and not view.is_teammate(seat) for seat, card in trick):",
+     "matched": false,
+     "box": "C173"
+    },
+    {
+     "line": 828,
+     "check": "if doomed_pagat:",
+     "matched": false,
+     "box": "C175"
+    },
+    {
+     "line": 837,
+     "check": "if (\"show_called\" in TACTICS and called and view.i_am_partner and foe_after and not view.holds(\"skiz\") and not view.holds(\"XXI\") and lead_seat == view.declarer_position and lead_card.is_tarokk() and _",
+     "matched": false,
+     "box": "C177"
+    },
+    {
+     "line": 844,
+     "check": "if at_risk and foe_after:",
+     "matched": false,
+     "box": "C179"
+    },
+    {
+     "line": 848,
+     "check": "if _announced(view, \"pagat_ultimo\", by_me=True):",
+     "matched": false
+    },
+    {
+     "line": 860,
+     "check": "if at_risk and foe_after:",
+     "matched": false,
+     "box": "C180"
+    },
+    {
+     "line": 868,
+     "check": "if _hunting(view):",
+     "matched": false,
+     "box": "C182"
+    },
+    {
+     "line": 902,
+     "check": "if _announced(view, \"trull\"):",
+     "matched": false
+    },
+    {
+     "line": 933,
+     "check": "if view.is_teammate(winner_seat):",
+     "matched": false,
+     "box": "C204"
+    },
+    {
+     "line": 952,
+     "check": "if not seats_after:",
+     "matched": false
+    },
+    {
+     "line": 956,
+     "check": "if hit_hard and last_winners:",
+     "matched": false,
+     "box": "C212"
+    },
+    {
+     "line": 964,
+     "check": "if (\"kurta\" in TACTICS and last_winners and trick_points < 5 and len(view.trick_history) < 4 and len(view.tarokks) >= 7 and any(view.is_teammate(seat) for seat in seats_after)):",
+     "matched": false,
+     "box": "C214"
+    },
+    {
+     "line": 968,
+     "check": "if last_winners and seats_after and not worth_it:",
+     "matched": false
+    },
+    {
+     "line": 972,
+     "check": "if last_winners and (not seats_after or worth_it):",
+     "matched": false,
+     "box": "C218"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "hand_number": 19,
+   "phase": "playing",
+   "trick_number": 6,
+   "position": 3,
+   "action": "play_card",
+   "payload": {
+    "card_id": "668fcfbc-660c-4425-8508-4a272eaec322"
+   },
+   "reason_key": "hint.follow.only_card",
+   "reason_params": {
+    "card": "668fcfbc-660c-4425-8508-4a272eaec322"
+   },
+   "tree_route": "C166 → C167",
+   "route": [
+    {
+     "line": 982,
+     "check": "if not view.current_trick:",
+     "matched": false
+    },
+    {
+     "line": 797,
+     "check": "if len(legal) == 1:",
+     "matched": true,
+     "box": "C166"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "hand_number": 19,
+   "phase": "playing",
+   "trick_number": 7,
+   "position": 1,
+   "action": "play_card",
+   "payload": {
+    "card_id": "330f6747-958c-4939-80fd-18fe268cb998"
+   },
+   "reason_key": "hint.lead.ulti_support",
+   "reason_params": {
+    "card": "330f6747-958c-4939-80fd-18fe268cb998"
+   },
+   "tree_route": "C111 → C113 → C115 → C127 → C135 → C138 → C140 → C142 → C145 → C147 → C153 → C155 → C156",
+   "route": [
+    {
+     "line": 982,
+     "check": "if not view.current_trick:",
+     "matched": true
+    },
+    {
+     "line": 671,
+     "check": "if doomed_pagat:",
+     "matched": false,
+     "box": "C111"
+    },
+    {
+     "line": 675,
+     "check": "if pagat_card and _pagat_home_under_called(view, out):",
+     "matched": false,
+     "box": "C113"
+    },
+    {
+     "line": 679,
+     "check": "if _xxi_at_risk(view):",
+     "matched": false,
+     "box": "C115"
+    },
+    {
+     "line": 697,
+     "check": "if _hunting(view):",
+     "matched": false,
+     "box": "C127"
+    },
+    {
+     "line": 714,
+     "check": "if _announced(view, \"trull\") and view.declarer_position is not None and not view.on_declarer_side and low_suit:",
+     "matched": false,
+     "box": "C135"
+    },
+    {
+     "line": 719,
+     "check": "if waiting_seat == (view.position + 3) % 4 and strong_tarokks():",
+     "matched": false,
+     "box": "C138"
+    },
+    {
+     "line": 723,
+     "check": "if (\"pagat_catch\" in TACTICS and _side_announced(view, {\"trull\"}) and PAGAT in out and len(plain_tarokks) >= 5 and strong_tarokks()):",
+     "matched": false,
+     "box": "C140"
+    },
+    {
+     "line": 732,
+     "check": "if protecting and view.is_teammate((view.position + 3) % 4) and plain_tarokks:",
+     "matched": false
+    },
+    {
+     "line": 737,
+     "check": "if kings_bid and defender and enemy_suit:",
+     "matched": false,
+     "box": "C142"
+    },
+    {
+     "line": 741,
+     "check": "if defender and (xxi_played(view) or _skiz_played(view)) and low_suit:",
+     "matched": false,
+     "box": "C145"
+    },
+    {
+     "line": 744,
+     "check": "if protecting and low_suit:",
+     "matched": false
+    },
+    {
+     "line": 749,
+     "check": "if _announced(view, \"pagat_ultimo\", by_me=True) and view.holds(\"I\"):",
+     "matched": false,
+     "box": "C147"
+    },
+    {
+     "line": 765,
+     "check": "if ulti_against and len(plain_tarokks) == 1 and low_suit:",
+     "matched": false,
+     "box": "C153"
+    },
+    {
+     "line": 770,
+     "check": "if (\"ulti_support\" in TACTICS and len(plain_tarokks) >= 2 and out and any( a.announcement_type.value == \"pagat_ultimo\" and a.player_position in mates for a in view.announcements)):",
+     "matched": true,
+     "box": "C155"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "hand_number": 19,
+   "phase": "playing",
+   "trick_number": 7,
+   "position": 2,
+   "action": "play_card",
+   "payload": {
+    "card_id": "7f6a1bf8-b8c3-441c-821e-d2eff78f5303"
+   },
+   "reason_key": "hint.follow.low",
+   "reason_params": {
+    "card": "7f6a1bf8-b8c3-441c-821e-d2eff78f5303"
+   },
+   "tree_route": "C166 → C169 → C171 → C173 → C175 → C177 → C179 → C180 → C182 → C204 → C212 → C214 → C218",
+   "route": [
+    {
+     "line": 982,
+     "check": "if not view.current_trick:",
+     "matched": false
+    },
+    {
+     "line": 797,
+     "check": "if len(legal) == 1:",
+     "matched": false,
+     "box": "C166"
+    },
+    {
+     "line": 806,
+     "check": "if bound not in seats_after or not (winner_card.is_tarokk() or all(c.is_tarokk() for c in legal)):",
+     "matched": true
+    },
+    {
+     "line": 817,
+     "check": "if at_risk and xxi and bound is not None and not foe_after and not early_long:",
+     "matched": false,
+     "box": "C169"
+    },
+    {
+     "line": 819,
+     "check": "if at_risk and xxi and not foe_after and not early_long:",
+     "matched": false,
+     "box": "C171"
+    },
+    {
+     "line": 824,
+     "check": "if skiz and any(_is(card, XXI) and not view.is_teammate(seat) for seat, card in trick):",
+     "matched": false,
+     "box": "C173"
+    },
+    {
+     "line": 828,
+     "check": "if doomed_pagat:",
+     "matched": false,
+     "box": "C175"
+    },
+    {
+     "line": 837,
+     "check": "if (\"show_called\" in TACTICS and called and view.i_am_partner and foe_after and not view.holds(\"skiz\") and not view.holds(\"XXI\") and lead_seat == view.declarer_position and lead_card.is_tarokk() and _",
+     "matched": false,
+     "box": "C177"
+    },
+    {
+     "line": 844,
+     "check": "if at_risk and foe_after:",
+     "matched": false,
+     "box": "C179"
+    },
+    {
+     "line": 848,
+     "check": "if _announced(view, \"pagat_ultimo\", by_me=True):",
+     "matched": false
+    },
+    {
+     "line": 860,
+     "check": "if at_risk and foe_after:",
+     "matched": false,
+     "box": "C180"
+    },
+    {
+     "line": 868,
+     "check": "if _hunting(view):",
+     "matched": false,
+     "box": "C182"
+    },
+    {
+     "line": 902,
+     "check": "if _announced(view, \"trull\"):",
+     "matched": false
+    },
+    {
+     "line": 933,
+     "check": "if view.is_teammate(winner_seat):",
+     "matched": false,
+     "box": "C204"
+    },
+    {
+     "line": 952,
+     "check": "if not seats_after:",
+     "matched": false
+    },
+    {
+     "line": 956,
+     "check": "if hit_hard and last_winners:",
+     "matched": false,
+     "box": "C212"
+    },
+    {
+     "line": 964,
+     "check": "if (\"kurta\" in TACTICS and last_winners and trick_points < 5 and len(view.trick_history) < 4 and len(view.tarokks) >= 7 and any(view.is_teammate(seat) for seat in seats_after)):",
+     "matched": false,
+     "box": "C214"
+    },
+    {
+     "line": 968,
+     "check": "if last_winners and seats_after and not worth_it:",
+     "matched": false
+    },
+    {
+     "line": 972,
+     "check": "if last_winners and (not seats_after or worth_it):",
+     "matched": false,
+     "box": "C218"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "hand_number": 19,
+   "phase": "playing",
+   "trick_number": 7,
+   "position": 3,
+   "action": "play_card",
+   "payload": {
+    "card_id": "35f96dc3-f6bc-4769-8120-1a7b85e67b2e"
+   },
+   "reason_key": "hint.follow.low",
+   "reason_params": {
+    "card": "35f96dc3-f6bc-4769-8120-1a7b85e67b2e"
+   },
+   "tree_route": "C166 → C169 → C171 → C173 → C175 → C177 → C179 → C180 → C182 → C204 → C212 → C214 → C218",
+   "route": [
+    {
+     "line": 982,
+     "check": "if not view.current_trick:",
+     "matched": false
+    },
+    {
+     "line": 797,
+     "check": "if len(legal) == 1:",
+     "matched": false,
+     "box": "C166"
+    },
+    {
+     "line": 806,
+     "check": "if bound not in seats_after or not (winner_card.is_tarokk() or all(c.is_tarokk() for c in legal)):",
+     "matched": true
+    },
+    {
+     "line": 817,
+     "check": "if at_risk and xxi and bound is not None and not foe_after and not early_long:",
+     "matched": false,
+     "box": "C169"
+    },
+    {
+     "line": 819,
+     "check": "if at_risk and xxi and not foe_after and not early_long:",
+     "matched": false,
+     "box": "C171"
+    },
+    {
+     "line": 824,
+     "check": "if skiz and any(_is(card, XXI) and not view.is_teammate(seat) for seat, card in trick):",
+     "matched": false,
+     "box": "C173"
+    },
+    {
+     "line": 828,
+     "check": "if doomed_pagat:",
+     "matched": false,
+     "box": "C175"
+    },
+    {
+     "line": 837,
+     "check": "if (\"show_called\" in TACTICS and called and view.i_am_partner and foe_after and not view.holds(\"skiz\") and not view.holds(\"XXI\") and lead_seat == view.declarer_position and lead_card.is_tarokk() and _",
+     "matched": false,
+     "box": "C177"
+    },
+    {
+     "line": 844,
+     "check": "if at_risk and foe_after:",
+     "matched": false,
+     "box": "C179"
+    },
+    {
+     "line": 848,
+     "check": "if _announced(view, \"pagat_ultimo\", by_me=True):",
+     "matched": false
+    },
+    {
+     "line": 860,
+     "check": "if at_risk and foe_after:",
+     "matched": false,
+     "box": "C180"
+    },
+    {
+     "line": 868,
+     "check": "if _hunting(view):",
+     "matched": false,
+     "box": "C182"
+    },
+    {
+     "line": 902,
+     "check": "if _announced(view, \"trull\"):",
+     "matched": false
+    },
+    {
+     "line": 933,
+     "check": "if view.is_teammate(winner_seat):",
+     "matched": false,
+     "box": "C204"
+    },
+    {
+     "line": 952,
+     "check": "if not seats_after:",
+     "matched": false
+    },
+    {
+     "line": 956,
+     "check": "if hit_hard and last_winners:",
+     "matched": false,
+     "box": "C212"
+    },
+    {
+     "line": 964,
+     "check": "if (\"kurta\" in TACTICS and last_winners and trick_points < 5 and len(view.trick_history) < 4 and len(view.tarokks) >= 7 and any(view.is_teammate(seat) for seat in seats_after)):",
+     "matched": false,
+     "box": "C214"
+    },
+    {
+     "line": 968,
+     "check": "if last_winners and seats_after and not worth_it:",
+     "matched": false
+    },
+    {
+     "line": 972,
+     "check": "if last_winners and (not seats_after or worth_it):",
+     "matched": false,
+     "box": "C218"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "hand_number": 19,
+   "phase": "playing",
+   "trick_number": 8,
+   "position": 1,
+   "action": "play_card",
+   "payload": {
+    "card_id": "67feea22-44a5-4e0a-bd74-e1dfba0f4d79"
+   },
+   "reason_key": "hint.lead.declarer_tarokk",
+   "reason_params": {
+    "card": "67feea22-44a5-4e0a-bd74-e1dfba0f4d79"
+   },
+   "tree_route": "C111 → C113 → C115 → C127 → C135 → C138 → C140 → C142 → C145 → C147 → C153 → C155 → C157 → C159 → C160",
+   "route": [
+    {
+     "line": 982,
+     "check": "if not view.current_trick:",
+     "matched": true
+    },
+    {
+     "line": 671,
+     "check": "if doomed_pagat:",
+     "matched": false,
+     "box": "C111"
+    },
+    {
+     "line": 675,
+     "check": "if pagat_card and _pagat_home_under_called(view, out):",
+     "matched": false,
+     "box": "C113"
+    },
+    {
+     "line": 679,
+     "check": "if _xxi_at_risk(view):",
+     "matched": false,
+     "box": "C115"
+    },
+    {
+     "line": 697,
+     "check": "if _hunting(view):",
+     "matched": false,
+     "box": "C127"
+    },
+    {
+     "line": 714,
+     "check": "if _announced(view, \"trull\") and view.declarer_position is not None and not view.on_declarer_side and low_suit:",
+     "matched": false,
+     "box": "C135"
+    },
+    {
+     "line": 719,
+     "check": "if waiting_seat == (view.position + 3) % 4 and strong_tarokks():",
+     "matched": false,
+     "box": "C138"
+    },
+    {
+     "line": 723,
+     "check": "if (\"pagat_catch\" in TACTICS and _side_announced(view, {\"trull\"}) and PAGAT in out and len(plain_tarokks) >= 5 and strong_tarokks()):",
+     "matched": false,
+     "box": "C140"
+    },
+    {
+     "line": 732,
+     "check": "if protecting and view.is_teammate((view.position + 3) % 4) and plain_tarokks:",
+     "matched": false
+    },
+    {
+     "line": 737,
+     "check": "if kings_bid and defender and enemy_suit:",
+     "matched": false,
+     "box": "C142"
+    },
+    {
+     "line": 741,
+     "check": "if defender and (xxi_played(view) or _skiz_played(view)) and low_suit:",
+     "matched": false,
+     "box": "C145"
+    },
+    {
+     "line": 744,
+     "check": "if protecting and low_suit:",
+     "matched": false
+    },
+    {
+     "line": 749,
+     "check": "if _announced(view, \"pagat_ultimo\", by_me=True) and view.holds(\"I\"):",
+     "matched": false,
+     "box": "C147"
+    },
+    {
+     "line": 765,
+     "check": "if ulti_against and len(plain_tarokks) == 1 and low_suit:",
+     "matched": false,
+     "box": "C153"
+    },
+    {
+     "line": 770,
+     "check": "if (\"ulti_support\" in TACTICS and len(plain_tarokks) >= 2 and out and any( a.announcement_type.value == \"pagat_ultimo\" and a.player_position in mates for a in view.announcements)):",
+     "matched": false,
+     "box": "C155"
+    },
+    {
+     "line": 779,
+     "check": "if view.on_declarer_side and out and len(tarokks) > len(out) / 2 and strong_tarokks():",
+     "matched": false,
+     "box": "C157"
+    },
+    {
+     "line": 784,
+     "check": "if \"declarer_tarokk\" in TACTICS and view.on_declarer_side and strong_tarokks():",
+     "matched": true,
+     "box": "C159"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "hand_number": 19,
+   "phase": "playing",
+   "trick_number": 8,
+   "position": 2,
+   "action": "play_card",
+   "payload": {
+    "card_id": "dc18b47e-0dd1-46bc-88b3-01322dcd4234"
+   },
+   "reason_key": "hint.follow.low",
+   "reason_params": {
+    "card": "dc18b47e-0dd1-46bc-88b3-01322dcd4234"
+   },
+   "tree_route": "C166 → C169 → C171 → C173 → C175 → C177 → C179 → C180 → C182 → C204 → C212 → C214 → C218",
+   "route": [
+    {
+     "line": 982,
+     "check": "if not view.current_trick:",
+     "matched": false
+    },
+    {
+     "line": 797,
+     "check": "if len(legal) == 1:",
+     "matched": false,
+     "box": "C166"
+    },
+    {
+     "line": 806,
+     "check": "if bound not in seats_after or not (winner_card.is_tarokk() or all(c.is_tarokk() for c in legal)):",
+     "matched": true
+    },
+    {
+     "line": 817,
+     "check": "if at_risk and xxi and bound is not None and not foe_after and not early_long:",
+     "matched": false,
+     "box": "C169"
+    },
+    {
+     "line": 819,
+     "check": "if at_risk and xxi and not foe_after and not early_long:",
+     "matched": false,
+     "box": "C171"
+    },
+    {
+     "line": 824,
+     "check": "if skiz and any(_is(card, XXI) and not view.is_teammate(seat) for seat, card in trick):",
+     "matched": false,
+     "box": "C173"
+    },
+    {
+     "line": 828,
+     "check": "if doomed_pagat:",
+     "matched": false,
+     "box": "C175"
+    },
+    {
+     "line": 837,
+     "check": "if (\"show_called\" in TACTICS and called and view.i_am_partner and foe_after and not view.holds(\"skiz\") and not view.holds(\"XXI\") and lead_seat == view.declarer_position and lead_card.is_tarokk() and _",
+     "matched": false,
+     "box": "C177"
+    },
+    {
+     "line": 844,
+     "check": "if at_risk and foe_after:",
+     "matched": false,
+     "box": "C179"
+    },
+    {
+     "line": 848,
+     "check": "if _announced(view, \"pagat_ultimo\", by_me=True):",
+     "matched": false
+    },
+    {
+     "line": 860,
+     "check": "if at_risk and foe_after:",
+     "matched": false,
+     "box": "C180"
+    },
+    {
+     "line": 868,
+     "check": "if _hunting(view):",
+     "matched": false,
+     "box": "C182"
+    },
+    {
+     "line": 902,
+     "check": "if _announced(view, \"trull\"):",
+     "matched": false
+    },
+    {
+     "line": 933,
+     "check": "if view.is_teammate(winner_seat):",
+     "matched": false,
+     "box": "C204"
+    },
+    {
+     "line": 952,
+     "check": "if not seats_after:",
+     "matched": false
+    },
+    {
+     "line": 956,
+     "check": "if hit_hard and last_winners:",
+     "matched": false,
+     "box": "C212"
+    },
+    {
+     "line": 964,
+     "check": "if (\"kurta\" in TACTICS and last_winners and trick_points < 5 and len(view.trick_history) < 4 and len(view.tarokks) >= 7 and any(view.is_teammate(seat) for seat in seats_after)):",
+     "matched": false,
+     "box": "C214"
+    },
+    {
+     "line": 968,
+     "check": "if last_winners and seats_after and not worth_it:",
+     "matched": false
+    },
+    {
+     "line": 972,
+     "check": "if last_winners and (not seats_after or worth_it):",
+     "matched": false,
+     "box": "C218"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "hand_number": 19,
+   "phase": "playing",
+   "trick_number": 8,
+   "position": 3,
+   "action": "play_card",
+   "payload": {
+    "card_id": "9e917493-c73b-41f2-a13d-0b406c3903d8"
+   },
+   "reason_key": "hint.follow.low",
+   "reason_params": {
+    "card": "9e917493-c73b-41f2-a13d-0b406c3903d8"
+   },
+   "tree_route": "C166 → C169 → C171 → C173 → C175 → C177 → C179 → C180 → C182 → C204 → C212 → C214 → C218",
+   "route": [
+    {
+     "line": 982,
+     "check": "if not view.current_trick:",
+     "matched": false
+    },
+    {
+     "line": 797,
+     "check": "if len(legal) == 1:",
+     "matched": false,
+     "box": "C166"
+    },
+    {
+     "line": 806,
+     "check": "if bound not in seats_after or not (winner_card.is_tarokk() or all(c.is_tarokk() for c in legal)):",
+     "matched": true
+    },
+    {
+     "line": 817,
+     "check": "if at_risk and xxi and bound is not None and not foe_after and not early_long:",
+     "matched": false,
+     "box": "C169"
+    },
+    {
+     "line": 819,
+     "check": "if at_risk and xxi and not foe_after and not early_long:",
+     "matched": false,
+     "box": "C171"
+    },
+    {
+     "line": 824,
+     "check": "if skiz and any(_is(card, XXI) and not view.is_teammate(seat) for seat, card in trick):",
+     "matched": false,
+     "box": "C173"
+    },
+    {
+     "line": 828,
+     "check": "if doomed_pagat:",
+     "matched": false,
+     "box": "C175"
+    },
+    {
+     "line": 837,
+     "check": "if (\"show_called\" in TACTICS and called and view.i_am_partner and foe_after and not view.holds(\"skiz\") and not view.holds(\"XXI\") and lead_seat == view.declarer_position and lead_card.is_tarokk() and _",
+     "matched": false,
+     "box": "C177"
+    },
+    {
+     "line": 844,
+     "check": "if at_risk and foe_after:",
+     "matched": false,
+     "box": "C179"
+    },
+    {
+     "line": 848,
+     "check": "if _announced(view, \"pagat_ultimo\", by_me=True):",
+     "matched": false
+    },
+    {
+     "line": 860,
+     "check": "if at_risk and foe_after:",
+     "matched": false,
+     "box": "C180"
+    },
+    {
+     "line": 868,
+     "check": "if _hunting(view):",
+     "matched": false,
+     "box": "C182"
+    },
+    {
+     "line": 902,
+     "check": "if _announced(view, \"trull\"):",
+     "matched": false
+    },
+    {
+     "line": 933,
+     "check": "if view.is_teammate(winner_seat):",
+     "matched": false,
+     "box": "C204"
+    },
+    {
+     "line": 952,
+     "check": "if not seats_after:",
+     "matched": false
+    },
+    {
+     "line": 956,
+     "check": "if hit_hard and last_winners:",
+     "matched": false,
+     "box": "C212"
+    },
+    {
+     "line": 964,
+     "check": "if (\"kurta\" in TACTICS and last_winners and trick_points < 5 and len(view.trick_history) < 4 and len(view.tarokks) >= 7 and any(view.is_teammate(seat) for seat in seats_after)):",
+     "matched": false,
+     "box": "C214"
+    },
+    {
+     "line": 968,
+     "check": "if last_winners and seats_after and not worth_it:",
+     "matched": false
+    },
+    {
+     "line": 972,
+     "check": "if last_winners and (not seats_after or worth_it):",
+     "matched": false,
+     "box": "C218"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "hand_number": 19,
+   "phase": "playing",
+   "trick_number": 9,
+   "position": 1,
+   "action": "play_card",
+   "payload": {
+    "card_id": "e3944c44-f54f-4253-92a3-339d5561ecbe"
+   },
+   "reason_key": "hint.lead.long_suit",
+   "reason_params": {
+    "card": "e3944c44-f54f-4253-92a3-339d5561ecbe"
+   },
+   "tree_route": "C111 → C113 → C115 → C127 → C135 → C138 → C140 → C142 → C145 → C147 → C153 → C155 → C157 → C159 → C161 → C162",
+   "route": [
+    {
+     "line": 982,
+     "check": "if not view.current_trick:",
+     "matched": true
+    },
+    {
+     "line": 671,
+     "check": "if doomed_pagat:",
+     "matched": false,
+     "box": "C111"
+    },
+    {
+     "line": 675,
+     "check": "if pagat_card and _pagat_home_under_called(view, out):",
+     "matched": false,
+     "box": "C113"
+    },
+    {
+     "line": 679,
+     "check": "if _xxi_at_risk(view):",
+     "matched": false,
+     "box": "C115"
+    },
+    {
+     "line": 697,
+     "check": "if _hunting(view):",
+     "matched": false,
+     "box": "C127"
+    },
+    {
+     "line": 714,
+     "check": "if _announced(view, \"trull\") and view.declarer_position is not None and not view.on_declarer_side and low_suit:",
+     "matched": false,
+     "box": "C135"
+    },
+    {
+     "line": 719,
+     "check": "if waiting_seat == (view.position + 3) % 4 and strong_tarokks():",
+     "matched": false,
+     "box": "C138"
+    },
+    {
+     "line": 723,
+     "check": "if (\"pagat_catch\" in TACTICS and _side_announced(view, {\"trull\"}) and PAGAT in out and len(plain_tarokks) >= 5 and strong_tarokks()):",
+     "matched": false,
+     "box": "C140"
+    },
+    {
+     "line": 732,
+     "check": "if protecting and view.is_teammate((view.position + 3) % 4) and plain_tarokks:",
+     "matched": false
+    },
+    {
+     "line": 737,
+     "check": "if kings_bid and defender and enemy_suit:",
+     "matched": false,
+     "box": "C142"
+    },
+    {
+     "line": 741,
+     "check": "if defender and (xxi_played(view) or _skiz_played(view)) and low_suit:",
+     "matched": false,
+     "box": "C145"
+    },
+    {
+     "line": 744,
+     "check": "if protecting and low_suit:",
+     "matched": false
+    },
+    {
+     "line": 749,
+     "check": "if _announced(view, \"pagat_ultimo\", by_me=True) and view.holds(\"I\"):",
+     "matched": false,
+     "box": "C147"
+    },
+    {
+     "line": 765,
+     "check": "if ulti_against and len(plain_tarokks) == 1 and low_suit:",
+     "matched": false,
+     "box": "C153"
+    },
+    {
+     "line": 770,
+     "check": "if (\"ulti_support\" in TACTICS and len(plain_tarokks) >= 2 and out and any( a.announcement_type.value == \"pagat_ultimo\" and a.player_position in mates for a in view.announcements)):",
+     "matched": false,
+     "box": "C155"
+    },
+    {
+     "line": 779,
+     "check": "if view.on_declarer_side and out and len(tarokks) > len(out) / 2 and strong_tarokks():",
+     "matched": false,
+     "box": "C157"
+    },
+    {
+     "line": 784,
+     "check": "if \"declarer_tarokk\" in TACTICS and view.on_declarer_side and strong_tarokks():",
+     "matched": false,
+     "box": "C159"
+    },
+    {
+     "line": 787,
+     "check": "if low_suit:",
+     "matched": true,
+     "box": "C161"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "hand_number": 19,
+   "phase": "playing",
+   "trick_number": 9,
+   "position": 2,
+   "action": "play_card",
+   "payload": {
+    "card_id": "2e8803f7-c8d5-4e52-a319-0f62bddad084"
+   },
+   "reason_key": "hint.follow.only_card",
+   "reason_params": {
+    "card": "2e8803f7-c8d5-4e52-a319-0f62bddad084"
+   },
+   "tree_route": "C166 → C167",
+   "route": [
+    {
+     "line": 982,
+     "check": "if not view.current_trick:",
+     "matched": false
+    },
+    {
+     "line": 797,
+     "check": "if len(legal) == 1:",
+     "matched": true,
+     "box": "C166"
+    }
+   ],
+   "fallback": false
+  },
+  {
+   "hand_number": 19,
+   "phase": "playing",
+   "trick_number": 9,
+   "position": 3,
+   "action": "play_card",
+   "payload": {
+    "card_id": "5fea2794-069d-4704-b06a-c20c9f563eac"
+   },
+   "reason_key": "hint.follow.only_card",
+   "reason_params": {
+    "card": "5fea2794-069d-4704-b06a-c20c9f563eac"
+   },
+   "tree_route": "C166 → C167",
+   "route": [
+    {
+     "line": 982,
+     "check": "if not view.current_trick:",
+     "matched": false
+    },
+    {
+     "line": 797,
+     "check": "if len(legal) == 1:",
+     "matched": true,
+     "box": "C166"
+    }
+   ],
+   "fallback": false
+  }
+ ],
+ "last_game_over": {
+  "declarer": 0,
+  "partner": 1,
+  "declarer_alone": false,
+  "declarer_team_points": 79,
+  "opponent_team_points": 15,
+  "winner": "declarer_team",
+  "base_game_value": 1,
+  "game_multiplier": 2,
+  "final_game_value": 2,
+  "game_contra": false,
+  "player_scores": {
+   "0": 45,
+   "1": 45,
+   "2": 55,
+   "3": 55
+  },
+  "total_scores": [
+   27,
+   9,
+   -43,
+   7
+  ],
+  "hand_number": 19,
+  "achieved_announcements": [
+   {
+    "player_position": 1,
+    "announcement_type": "four_kings",
+    "announced": true,
+    "contra": false,
+    "recontra": false,
+    "contra_by": null,
+    "recontra_by": null,
+    "points": 2,
+    "multiplier": 1
+   },
+   {
+    "player_position": 0,
+    "announcement_type": "trull",
+    "announced": false,
+    "contra": false,
+    "recontra": false,
+    "contra_by": null,
+    "recontra_by": null,
+    "points": 1,
+    "multiplier": 1
+   },
+   {
+    "player_position": 0,
+    "announcement_type": "double_game",
+    "announced": false,
+    "contra": false,
+    "recontra": false,
+    "contra_by": null,
+    "recontra_by": null,
+    "points": 0,
+    "multiplier": 2
+   }
+  ],
+  "failed_announcements": [
+   {
+    "player_position": 0,
+    "announcement_type": "pagat_ultimo",
+    "announced": true,
+    "contra": false,
+    "recontra": false,
+    "contra_by": null,
+    "recontra_by": null,
+    "points": 10,
+    "multiplier": 1
+   }
+  ],
+  "announcement_details": [
+   {
+    "type": "four_kings",
+    "player_position": 1,
+    "team": "declarer_team",
+    "announced": true,
+    "points": 2,
+    "multiplier": 1,
+    "achieved": true,
+    "contra": false,
+    "recontra": false
+   },
+   {
+    "type": "trull",
+    "player_position": 0,
+    "team": "declarer_team",
+    "announced": false,
+    "points": 1,
+    "multiplier": 1,
+    "achieved": true,
+    "contra": false,
+    "recontra": false
+   },
+   {
+    "type": "double_game",
+    "player_position": 0,
+    "team": "declarer_team",
+    "announced": false,
+    "points": 0,
+    "multiplier": 2,
+    "achieved": true,
+    "contra": false,
+    "recontra": false
+   },
+   {
+    "type": "pagat_ultimo",
+    "player_position": 0,
+    "team": "declarer_team",
+    "announced": true,
+    "points": -10,
+    "multiplier": 1,
+    "achieved": false,
+    "contra": false,
+    "recontra": false
+   }
+  ],
+  "tarokk_declarations": []
+ },
+ "client": {
+  "language": "hu",
+  "tutorial": false,
+  "viewport": "384x385",
+  "user_agent": "Mozilla/5.0 (Linux; Android 16; SM-A556B Build/BP2A.250605.031.A3; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/157.0.8103.50 Mobile Safari/537.36 [FB_IAB/FB4A;FBAV/583.0.0.29.95;]",
+  "phase": "game_end",
+  "hint": null
+ }
+}
